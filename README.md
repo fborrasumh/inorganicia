@@ -103,11 +103,11 @@ Fernando Borrás Rocher (Universidad Miguel Hernández de Elche), Ricardo Mallav
 
 A partir de la Guía Docente 2026-2027 de la asignatura 1159 «Química General e Inorgánica» (Grado en Farmacia, UMH), impartida por Ricardo Mallavia Marín y Rocío Díaz Puertas.
 
-ORCID: Fernando Borrás Rocher [0000-0002-5519-4573](https://orcid.org/0000-0002-5519-4573) · Ricardo Mallavia Marín [0000-0001-7726-6577](https://orcid.org/0000-0001-7726-6577) · Rocío Díaz Puertas [0000-0002-3288-5697](https://orcid.org/0000-0002-3288-5697)
+ORCID: Fernando Borrás Rocher [0000-0002-5519-4573](https://orcid.org/0000-0002-5519-4573) · Ricardo Mallavia Marín [0000-0001-8058-1009](https://orcid.org/0000-0001-8058-1009) · Rocío Díaz Puertas [0000-0002-3288-5697](https://orcid.org/0000-0002-3288-5697)
 
 ## Cómo citar
 
-Borrás Rocher, F., Mallavia Marín, R. y Díaz Puertas, R. (2026). *InorgánicIA* (v1.0.0) [Software]. DOI: [10.5281/zenodo.24786551](https://doi.org/10.5281/zenodo.24786551)
+Borrás Rocher, F., Mallavia Marín, R. y Díaz Puertas, R. (2026). *InorgánicIA* (v1.0.1) [Software]. DOI: [10.5281/zenodo.24786551](https://doi.org/10.5281/zenodo.24786551)
 
 ## Licencia
 
