@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Si usas este software, cítalo con estos metadatos."
+title: "InorgánicIA"
+type: software
+authors:
+  - family-names: "Borrás Rocher"
+    given-names: "Fernando"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0002-5519-4573"
+  - family-names: "Mallavia Marín"
+    given-names: "Ricardo"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0001-7726-6577"
+  - family-names: "Díaz Puertas"
+    given-names: "Rocío"
+    affiliation: "Universidad Miguel Hernández de Elche (IDiBE)"
+    orcid: "https://orcid.org/0000-0002-3288-5697"
+doi: "10.5281/zenodo.24786551"
+version: "1.0.0"
+date-released: "2026-12-03"
+url: "https://fborrasumh.github.io/inorganicia/"
+repository-code: "https://github.com/fborrasumh/inorganicia"
+license: MIT
