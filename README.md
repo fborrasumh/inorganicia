@@ -8,6 +8,16 @@ Química General e Inorgánica (1159, Grado en Farmacia, UMH): práctica adaptat
 
 **Idiomas:** español (por defecto), inglés y portugués; selector en la barra superior (o `?lang=en` / `?lang=pt` en la URL). Con `?ejemplo` se abre directamente un estudiante de demostración.
 
+## Novedades de la versión 1.1: más visual, con evidencia detrás
+
+- **Moléculas, redes y complejos en 3D** con un visor propio (sin librerías, funciona sin conexión): se giran con el ratón, el dedo o las flechas del teclado; los pares libres se ven como lóbulos. Aparecen después de responder (para no regalar la respuesta) y en el laboratorio.
+- **Simulaciones animadas**: llenado de orbitales electrón a electrón (Madelung y Hund, con las excepciones), valoración de la dureza con EDTA en formato *predice-observa-explica* (curva de pCa y viraje del negro de eriocromo T), ensayo a la llama con espectro de líneas y desintegración aleatoria de 100 núcleos frente a la curva.
+- **Gamificación moderada**: mapa de dominio por RA con bronce, plata y oro (40/70/90 %), reto diario de 5 ejercicios intercalados, racha de días y 13 logros ligados al dominio y al hábito. Sin rankings públicos ni puntos por rapidez.
+- **Seguridad antes de comprobar** («Lo adivino / Creo que sí / Seguro») con gráfico de calibración y aviso de hipercorrección cuando se falla estando seguro.
+- **Autoexplicación tras un fallo**: el estudiante marca en qué paso de la resolución falló.
+- **Bloques de carga** para formular (dos filas de igual longitud = carga total cero) y un color por RA en toda la app.
+- Informe de evidencia que justifica cada cambio (y lo que se descartó): ver la sección «Método y evidencia» de la app.
+
 ## Qué hace
 
 - **Diagnóstico inicial**: 9 preguntas, una por cada resultado de aprendizaje (RA) de la guía docente.
@@ -16,8 +26,8 @@ Química General e Inorgánica (1159, Grado en Farmacia, UMH): práctica adaptat
 - **Ruta adaptativa explicable**: modelo tipo Elo por tipo de ejercicio con olvido; nivel de dificultad elegido para una probabilidad de acierto ≥ 60 %; práctica intercalada y repaso espaciado. El estudiante ve siempre por qué le toca cada ejercicio.
 - **Ejemplos resueltos** la primera vez que aparece un tipo de ejercicio y **pistas graduadas** que se retiran al practicar; segundo intento antes de ver la solución.
 - **Simulacros con las reglas de la guía (p. 8)**: test de formulación (20 preguntas; apto con ≥ 14 aciertos y ≤ 4 fallos por apartado), test de prácticas (20 preguntas; −0,25 por fallo) y test de evaluación continua (4 + 4 + 2 + 1, con pregunta descriptiva autoevaluada con lista de comprobación).
-- **Laboratorio interactivo**: tabla periódica (bloques, electronegatividad, energía de ionización, configuración y cajas de orbitales), simulador TRPECV, diagramas de orbitales moleculares y curva de desintegración.
-- **Progreso**: dominio estimado por RA, próximos repasos y actividad de las dos últimas semanas.
+- **Laboratorio interactivo**: tabla periódica (bloques, electronegatividad, energía de ionización, configuración y cajas de orbitales), simulador TRPECV, diagramas de orbitales moleculares, desintegración, moléculas 3D, redes cristalinas 3D, llenado de orbitales animado, valoración con EDTA y ensayo a la llama.
+- **Progreso**: mapa de dominio con medallas, racha, logros, calibración de la seguridad, dominio estimado por RA, próximos repasos y actividad de las dos últimas semanas.
 - **Profesorado**: analítica de ejercicios a partir de los registros anónimos que el alumnado decide exportar (acierto, uso de pistas, tiempo, errores frecuentes y propuestas que decide el profesorado), CSV, exportación a Moodle (GIFT) y la guía docente vista como datos.
 
 ## Qué hace el código y qué hace la IA
@@ -42,6 +52,8 @@ La app produce los datos, pero no produce por sí sola evidencia publicable. Par
 ## Base pedagógica
 
 Práctica de recuperación (Roediger y Karpicke, 2006, doi:10.1111/j.1467-9280.2006.01693.x), repaso espaciado (Cepeda et al., 2006, doi:10.1037/0033-2909.132.3.354), práctica intercalada (Rohrer y Taylor, 2007, doi:10.1007/s11251-007-9015-8), ejemplos resueltos con retirada gradual (Renkl y Atkinson, 2003, doi:10.1207/S15326985EP3801_3), feedback específico (Hattie y Timperley, 2007, doi:10.3102/003465430298487), carga cognitiva (Sweller et al., 1998, doi:10.1023/A:1022193728205), revisión de técnicas (Dunlosky et al., 2013, doi:10.1177/1529100612453266) y modelo Elo (Pelánek, 2016, doi:10.1016/j.compedu.2016.03.017). La app no adapta por «estilos de aprendizaje» (Pashler et al., 2008, doi:10.1111/j.1539-6053.2009.01038.x).
+
+Versión 1.1: animaciones frente a imágenes estáticas (Höffler y Leutner, 2007, doi:10.1016/j.learninstruc.2007.09.013; Ploetzner et al., 2021, doi:10.1007/s11251-021-09541-w), pensamiento visoespacial en química (Wu y Shah, 2004, doi:10.1002/sce.10126), gamificación (Sailer y Homner, 2020, doi:10.1007/s10648-019-09498-w), autoexplicación (Bisra et al., 2018, doi:10.1007/s10648-018-9434-x), hipercorrección (Butterfield y Metcalfe, 2006, doi:10.1007/s11409-006-6894-z), recuperación espaciada (Latimier et al., 2021, doi:10.1007/s10648-020-09572-8), intercalado (Brunmair y Richter, 2019, doi:10.1037/bul0000209), intentar antes de la explicación (Sinha y Kapur, 2021, doi:10.3102/00346543211019105) y sensación de aprender frente a aprendizaje real (Deslauriers et al., 2019, doi:10.1073/pnas.1821936116).
 
 ## Análisis de la guía docente (autopsia)
 
@@ -77,7 +89,9 @@ Fuente: Guía Docente 1159 «Química General e Inorgánica», curso 2026-2027, 
 
 ## Límites
 
-- No se ha medido todavía su efecto en estudiantes reales.
+- No se ha medido todavía su efecto en estudiantes reales (ni el de la 1.0 ni el de las novedades de la 1.1).
+- La gamificación tiene efectos pequeños y muy variables según el diseño; aquí se ha limitado a reforzar dominio y hábito.
+- Los modelos 3D usan ángulos ideales y longitudes de enlace aproximadas; la valoración usa una constante condicional fija a pH 10; las líneas de emisión de la llama son aproximadas.
 - Los nombres de química inorgánica en inglés y portugués, y los nombres de los ligandos de coordinación en los tres idiomas, deben revisarse con el profesorado frente a las recomendaciones IUPAC vigentes.
 - Los datos de electronegatividad y energía de ionización cubren los elementos más usados, no toda la tabla.
 - El examen final es de desarrollo: la app solo lo entrena en parte.
@@ -94,8 +108,8 @@ Fuente: Guía Docente 1159 «Química General e Inorgánica», curso 2026-2027, 
 
 ## Pruebas
 
-- `node tests/logic_test.js`: 46 156 comprobaciones de la lógica pura (masas molares, configuraciones, TRPECV, orbitales moleculares, ajuste de las 25 ecuaciones, complejos, núclidos; los 25 generadores en 3 idiomas, 3 niveles y 60 semillas: la solución se acepta, una respuesta absurda se rechaza, no hay huecos y el resultado es determinista; reglas de los simulacros).
-- `python3 tests/smoke_test.py`: interfaz completa con IA simulada (filtro de fugas, citas inventadas, notas eliminadas, tres proveedores y selector de modelos, error 429 traducido), descargas, persistencia, idiomas, sin red, móvil, axe-core y CPU ×4.
+- `node tests/logic_test.js`: 46 440 comprobaciones de la lógica pura (masas molares, configuraciones, TRPECV, orbitales moleculares, ajuste de las 25 ecuaciones, complejos, núclidos; los 25 generadores en 3 idiomas, 3 niveles y 60 semillas: la solución se acepta, una respuesta absurda se rechaza, no hay huecos y el resultado es determinista; reglas de los simulacros; en la 1.1, ángulos de todos los modelos 3D, coordinación de los complejos, llenado de orbitales, curva de valoración, racha, calibración, reto diario y logros).
+- `python3 tests/smoke_test.py`: interfaz completa con IA simulada (filtro de fugas, citas inventadas, notas eliminadas, tres proveedores y selector de modelos, error 429 traducido), descargas, persistencia, idiomas, sin red, móvil, axe-core (también en las nueve pestañas del laboratorio y en la práctica con 3D) y CPU ×4; en la 1.1, giro del 3D con teclado, seguridad, autoexplicación, reto diario y logros.
 
 ## Autoría
 
@@ -107,7 +121,7 @@ ORCID: Fernando Borrás Rocher [0000-0002-5519-4573](https://orcid.org/0000-0002
 
 ## Cómo citar
 
-Borrás Rocher, F., Mallavia Marín, R. y Díaz Puertas, R. (2026). *InorgánicIA* (v1.0.1) [Software]. DOI: [10.5281/zenodo.24786551](https://doi.org/10.5281/zenodo.24786551)
+Borrás Rocher, F., Mallavia Marín, R. y Díaz Puertas, R. (2026). *InorgánicIA* (v1.1.0) [Software]. DOI: [10.5281/zenodo.24786551](https://doi.org/10.5281/zenodo.24786551)
 
 ## Licencia
 

@@ -458,6 +458,55 @@ table{border-collapse:collapse;width:100%;font-size:13.8px}th{background:var(--p
 .nu-ec .nu-coef{width:52px!important;flex:none;min-width:0}
 .nu-pt{grid-template-columns:repeat(18,minmax(30px,1fr));padding-bottom:4px}
 @media(max-width:640px){.nu-ptinfo{grid-template-columns:minmax(0,1fr)}.nu-dl{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr)}}
+/* ══ 1.1 · cambio visual ══ */
+.nu-hero{background:radial-gradient(120% 140% at 100% 0%,#1E3F63 0%,var(--tinta) 55%),var(--tinta);display:grid;grid-template-columns:1fr 230px;column-gap:24px}.nu-hero>*:not(.nu-heromol){grid-column:1}
+.nu-heromol{grid-column:2;grid-row:1/span 5;align-self:start;background:radial-gradient(circle at 50% 45%,rgba(127,214,196,.16),transparent 65%);border-radius:50%}
+.nu-heromol .nu-v3c{justify-content:center}.nu-heromol .btn-ghost{color:#C3D3E2;border-color:rgba(255,255,255,.25);background:transparent}
+.nu-heromol svg text{paint-order:stroke}
+@media(max-width:760px){.nu-hero{grid-template-columns:1fr}.nu-heromol{grid-column:1;grid-row:auto;max-width:220px;margin:0 auto 6px}}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.nu-chipra{background:color-mix(in srgb,var(--rc) 12%,#fff);color:color-mix(in srgb,var(--rc) 80%,#000);border-color:color-mix(in srgb,var(--rc) 35%,#fff)}
+#itemCard{border-top:4px solid var(--brasa)}
+/* visor 3D */
+.nu-v3 svg{width:100%;display:block;cursor:grab;touch-action:none;border-radius:12px}.nu-v3 svg:active{cursor:grabbing}.nu-v3 svg:focus-visible{outline:3px solid var(--c-ctx);outline-offset:2px}
+.nu-v3c{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px}
+.nu-visbox{margin:12px 0;padding:12px;border:1px solid var(--linea);border-radius:12px;background:linear-gradient(180deg,#FAFCFE,#F1F5FA)}.nu-visbox .help{margin:0 0 6px}
+.nu-bloques{max-width:100%;height:auto;display:block}
+/* confianza y autoexplicación */
+.nu-conf{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin:12px 0 0;font-size:14px;color:var(--gris)}.nu-confb{min-height:40px;padding:6px 12px;border-radius:999px;border:1.5px solid var(--linea);background:#fff;color:var(--tinta);font:600 13px var(--texto);cursor:pointer}
+.nu-confb[aria-pressed=true]{background:var(--tinta);color:#fff;border-color:var(--tinta)}
+.nu-autoexp{margin:12px 0;padding:12px;border-radius:12px;background:var(--brasa-suave);border:1px solid #F5C9B8}.nu-autoexp p{margin:0 0 8px}.nu-autob{display:flex;gap:6px;flex-wrap:wrap}
+/* reto del día */
+.nu-reto{display:flex;gap:12px;align-items:center;flex-wrap:wrap;justify-content:space-between;margin:0 0 14px;padding:12px 16px;border-radius:14px;background:linear-gradient(90deg,#FFF6EC,#FDEBE4);border:1px solid #F4D2BF}.nu-reto.on{box-shadow:0 0 0 2px var(--brasa)}
+.nu-retodots{display:flex;gap:6px}.nu-retodots span{width:14px;height:14px;border-radius:50%;background:#fff;border:2px solid #E7B9A5}.nu-retodots .ok{background:var(--forjado);border-color:var(--forjado)}.nu-retodots .ko{background:#C9441F;border-color:#C9441F}
+.nu-retofin{font-weight:700;color:var(--forjado)}
+/* mapa de dominio */
+.nu-mapa{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.nu-tile{position:relative;text-align:left;padding:12px;min-height:118px;border-radius:14px;border:1.5px solid var(--linea);background:#fff;cursor:pointer;display:grid;grid-template-columns:1fr auto;align-content:start;gap:2px 6px;font:inherit;color:var(--tinta);transition:transform .15s}
+.nu-tile:hover{transform:translateY(-2px)}.nu-tile:focus-visible{outline:3px solid var(--c-ctx);outline-offset:2px}
+.nu-tsim{width:34px;height:34px;border-radius:8px;background:var(--rc);color:#fff;display:grid;place-items:center;font:800 15px var(--display)}
+.nu-tid{font:700 11px var(--mono);color:var(--gris);grid-column:1}.nu-tn{grid-column:1/-1;font-size:13px;line-height:1.25}
+.nu-tring{grid-column:2;grid-row:1/span 2;position:relative;width:44px;height:44px}.nu-tring svg{width:44px;height:44px}.nu-tring b{position:absolute;inset:0;display:grid;place-items:center;font-size:12px}
+.nu-medal{position:absolute;top:-8px;right:10px;font:700 10px var(--mono);letter-spacing:.06em;text-transform:uppercase;padding:2px 7px;border-radius:999px;color:#fff}
+.nu-tile.bronce{border-color:#B9783F}.nu-tile.bronce .nu-medal{background:#8E5A2B}.nu-tile.plata{border-color:#8A97A8}.nu-tile.plata .nu-medal{background:#5E6B7C}.nu-tile.oro{border-color:#C98200;background:linear-gradient(160deg,#FFF9E8,#fff)}.nu-tile.oro .nu-medal{background:#8A6100}
+.nu-racha{margin-top:12px;font-size:14px}
+.nu-logros{display:grid;gap:8px}.nu-logro{display:flex;gap:10px;align-items:center;padding:8px 10px;border-radius:10px;border:1px dashed var(--linea);color:var(--gris)}.nu-logro small{display:block;font-size:12.5px}.nu-logro.on{border-style:solid;border-color:#E5C27A;background:#FFF9E8;color:var(--tinta)}.nu-lico{font-size:20px;color:#8A6100}
+.nu-cal{width:100%;max-width:340px;height:auto}
+.nu-confeti{position:fixed;inset:0;pointer-events:none;z-index:99;overflow:hidden}.nu-confeti i{position:absolute;top:-12px;width:8px;height:12px;border-radius:2px;animation:nuCae 1.6s ease-in forwards}
+@keyframes nuCae{to{transform:translateY(105vh) rotate(540deg);opacity:.2}}
+/* laboratorio */
+.nu-seg{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.nu-nucgrid{width:100%;max-width:360px;height:auto}
+.nu-matraz{width:150px;height:170px;margin:0 auto 10px;position:relative;clip-path:polygon(38% 0,62% 0,62% 35%,100% 100%,0 100%,38% 35%);background:#E8EEF4;border-radius:6px}
+.nu-liq{position:absolute;left:0;right:0;bottom:0;height:55%;background:var(--liq);transition:background .4s}
+.nu-pred{padding:12px;border-radius:12px;background:#EEF5FB;border:1px solid #C9DCEE}.nu-pred .nu-inline{display:flex;gap:8px;align-items:center;margin-top:6px}.nu-pred input{max-width:120px}
+.nu-espectro{width:100%;max-width:340px;height:auto;background:#0F2237;border-radius:6px;margin:6px 0}
+.nu-mechero{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;min-height:220px}
+.nu-flama{width:70px;height:150px;border-radius:50% 50% 45% 45%/70% 70% 30% 30%;background:radial-gradient(ellipse at 50% 85%,#fff 0 12%,var(--fl) 40%,transparent 72%);filter:blur(1px)}
+.nu-flama.viva{animation:nuFl 0.9s ease-in-out infinite alternate}@keyframes nuFl{from{transform:scaleY(1) skewX(-2deg)}to{transform:scaleY(1.08) skewX(2deg)}}
+.nu-tubo{width:26px;height:60px;background:linear-gradient(90deg,#7C93AC,#C3D3E2,#7C93AC);border-radius:3px}
+@media(prefers-reduced-motion:reduce){.nu-tile{transition:none}.nu-liq{transition:none}}
+@media(max-width:760px){.nu-hero>.nu-heromol{order:3;max-width:180px}.nu-hero>.actions,.nu-hero>.fa-inicio,.nu-hero>.fa-autores{order:4}}
 </style></head>
 <body>
 <svg style="display:none" aria-hidden="true">
@@ -525,7 +574,8 @@ table{border-collapse:collapse;width:100%;font-size:13.8px}th{background:var(--p
 <main id="app">
 <!-- 0 · INICIO -->
 <section class="screen" data-step="0">
-  <div class="hero">
+  <div class="hero nu-hero">
+    <div class="nu-heromol" id="heroMol" aria-hidden="false"></div>
     <p class="eyebrow" data-i18n="hero.eyebrow">Química General e Inorgánica · 1159 · Grado en Farmacia · Universidad Miguel Hernández de Elche</p>
     <h1 data-i18n="hero.h1">Aprende química inorgánica <em>practicando, no releyendo</em></h1>
     <p class="lede" data-i18n="hero.lede">Ejercicios infinitos de formulación, estructura atómica, enlace, sólidos, coordinación y cálculos de prácticas. El código genera cada ejercicio y comprueba tu respuesta al instante; una ruta adaptativa decide qué te toca repasar y te explica por qué.</p>
@@ -546,7 +596,7 @@ table{border-collapse:collapse;width:100%;font-size:13.8px}th{background:var(--p
   </div>
   <h2 class="sec-title" data-i18n="Más herramientas">Más herramientas</h2>
   <div class="nu-hubs">
-    <button class="nu-hub" type="button" data-hub="5" style="--c:#C98200"><svg class="i"><use href="#i-grid"/></svg><b data-i18n="Laboratorio interactivo">Laboratorio interactivo</b><span data-i18n="h1s">Tabla periódica, TRPECV, orbitales moleculares y desintegración radiactiva para explorar.</span></button>
+    <button class="nu-hub" type="button" data-hub="5" style="--c:#C98200"><svg class="i"><use href="#i-grid"/></svg><b data-i18n="Laboratorio interactivo">Laboratorio interactivo</b><span data-i18n="h1s2">Moléculas y redes en 3D, llenado de orbitales animado, valoración con EDTA, ensayo a la llama, tabla periódica y más.</span></button>
     <button class="nu-hub" type="button" data-hub="6" style="--c:#6B4FD8"><svg class="i"><use href="#i-users"/></svg><b data-i18n="Profesorado">Profesorado</b><span data-i18n="h2s">Analítica de ítems a partir de los registros anónimos del alumnado, exportación a Moodle y análisis de la guía.</span></button>
     <button class="nu-hub" type="button" data-hub="7" style="--c:#0E8C7A"><svg class="i"><use href="#i-book"/></svg><b data-i18n="Método y evidencia">Método y evidencia</b><span data-i18n="h3s">Qué técnicas de aprendizaje usa la app, con sus referencias, y qué no podemos afirmar todavía.</span></button>
   </div>
@@ -566,6 +616,7 @@ table{border-collapse:collapse;width:100%;font-size:13.8px}th{background:var(--p
 <!-- 2 · PRACTICAR -->
 <section class="screen" data-step="2">
   <header class="sh" style="--c:#E4572E"><div class="sh-ico"><svg class="i"><use href="#i-flame"/></svg></div><div><p class="sh-step" data-i18n="p2">Paso 2 de 4</p><h2 data-i18n="Práctica adaptativa">Práctica adaptativa</h2><p class="sh-lede" data-i18n="p2.lede">Cada ejercicio es nuevo y lo corrige el código al instante. Primero intenta recordar sin mirar; si fallas, tienes otra oportunidad antes de ver la solución.</p></div></header>
+  <div id="retoCard"></div>
   <div class="card nu-ruta">
     <div class="nu-ruta-top"><div class="field nu-foco"><label for="selFoco" data-i18n="Qué practicar">Qué practicar</label><select id="selFoco"></select></div><div class="nu-sesion" id="sesion" aria-live="polite"></div></div>
     <div id="porque" class="nu-porque"></div>
@@ -589,7 +640,12 @@ table{border-collapse:collapse;width:100%;font-size:13.8px}th{background:var(--p
 <!-- 4 · PROGRESO -->
 <section class="screen" data-step="4">
   <header class="sh" style="--c:#0E8C7A"><div class="sh-ico"><svg class="i"><use href="#i-chart"/></svg></div><div><p class="sh-step" data-i18n="p4">Paso 4 de 4</p><h2 data-i18n="Tu progreso">Tu progreso</h2><p class="sh-lede" data-i18n="p4.lede">Dominio estimado por resultado de aprendizaje. Es una estimación del modelo a partir de tus respuestas (y baja si dejas de practicar), no una nota.</p></div></header>
+  <div class="card"><h3 data-i18n="Mapa de dominio">Mapa de dominio</h3><p class="help" data-i18n="mapa.help">Cada casilla es un resultado de aprendizaje de la guía. Bronce desde el 40 % de dominio estimado, plata desde el 70 % y oro desde el 90 %. Sin rankings: solo compites con tu yo de ayer.</p><div id="mapaRA" class="nu-mapa"></div><div id="rachaBox" class="nu-racha"></div></div>
   <div class="card"><h3 data-i18n="Dominio por resultado de aprendizaje">Dominio por resultado de aprendizaje</h3><div id="barras"></div></div>
+  <div class="grid2">
+    <div class="card"><h3 data-i18n="Logros">Logros</h3><div id="logros" class="nu-logros"></div></div>
+    <div class="card"><h3 data-i18n="¿Sabes lo que sabes?">¿Sabes lo que sabes?</h3><p class="help" data-i18n="cal.help">Porcentaje de acierto según la seguridad que marcaste antes de comprobar. Si estás bien calibrado, «Seguro» debería acertar mucho más que «Lo adivino».</p><div id="calib"></div></div>
+  </div>
   <div class="grid2">
     <div class="card"><h3 data-i18n="Próximos repasos">Próximos repasos</h3><div id="repasos"></div></div>
     <div class="card"><h3 data-i18n="Actividad">Actividad</h3><div id="actividad"></div></div>
@@ -610,6 +666,11 @@ table{border-collapse:collapse;width:100%;font-size:13.8px}th{background:var(--p
     <button type="button" data-lab="vsepr" aria-pressed="false"><span data-i18n="TRPECV">TRPECV</span></button>
     <button type="button" data-lab="om" aria-pressed="false"><span data-i18n="Orbitales moleculares">Orbitales moleculares</span></button>
     <button type="button" data-lab="nuc" aria-pressed="false"><span data-i18n="Desintegración">Desintegración</span></button>
+    <button type="button" data-lab="m3d" aria-pressed="false"><span data-i18n="Moléculas 3D">Moléculas 3D</span></button>
+    <button type="button" data-lab="red" aria-pressed="false"><span data-i18n="Redes cristalinas">Redes cristalinas</span></button>
+    <button type="button" data-lab="aufbau" aria-pressed="false"><span data-i18n="Llenado de orbitales">Llenado de orbitales</span></button>
+    <button type="button" data-lab="val" aria-pressed="false"><span data-i18n="Valoración con EDTA">Valoración con EDTA</span></button>
+    <button type="button" data-lab="llama" aria-pressed="false"><span data-i18n="Ensayo a la llama">Ensayo a la llama</span></button>
   </div>
   <div class="card" id="labBody"></div>
 </section>
@@ -2064,7 +2125,137 @@ const I18N = {
 "Revisión de técnicas: recuperación y espaciado, las de mayor utilidad.": "Review of techniques: retrieval and spacing, the most useful ones.",
 "Modelo de dominio tipo Elo para elegir la dificultad.": "Elo-type mastery model to choose the difficulty.",
 "Por qué la app NO adapta por «estilos de aprendizaje»: no hay evidencia que lo respalde.": "Why the app does NOT adapt to “learning styles”: there is no evidence to support it.",
-"title": "InorgánicIA · General and Inorganic Chemistry, adaptive practice checked by code"
+"title": "InorgánicIA · General and Inorganic Chemistry, adaptive practice checked by code",
+"¡Reto del día completado: {0} de {1}!": "Daily challenge completed: {0} of {1}!",
+"Logro desbloqueado: {0}": "Achievement unlocked: {0}",
+"Modelo 3D de SF₄ (balancín), que puedes girar": "3D model of SF₄ (seesaw) that you can rotate",
+"Reto del día": "Daily challenge",
+"5 ejercicios intercalados: 3 de tus tipos más flojos y 2 sorpresa.": "5 interleaved exercises: 3 of your weakest types and 2 surprises.",
+"{0} de {1} hechos": "{0} of {1} done",
+"Hecho: {0} de {1}": "Done: {0} of {1}",
+"Volver a la ruta": "Back to the route",
+"Continuar el reto": "Continue the challenge",
+"Empezar el reto": "Start the challenge",
+"Ejercicio {0} de 5 del reto del día.": "Exercise {0} of 5 in today's challenge.",
+"¿Qué seguridad tienes?": "How sure are you?",
+"Lo adivino": "Guessing",
+"Creo que sí": "I think so",
+"Seguro": "Sure",
+"Estabas seguro y no era así. Precisamente estos errores, una vez corregidos, son los que mejor se recuerdan: vale la pena entenderlo bien.": "You were sure and it was wrong. These are exactly the errors that, once corrected, are remembered best: it is worth understanding it well.",
+"Bloques de carga: las dos filas deben medir lo mismo (carga total cero).": "Charge blocks: both rows must be the same length (total charge zero).",
+"Antes de seguir:": "Before moving on:",
+"¿en qué paso de la resolución estaba tu fallo?": "which step of the solution did you get wrong?",
+"Paso {0}": "Step {0}",
+"Fue un despiste": "It was a slip",
+"Anotado. Leer despacio el enunciado evita muchos despistes.": "Noted. Reading the question slowly prevents many slips.",
+"Anotado. Localizar el paso exacto que falla es una de las formas más eficaces de no repetir el error.": "Noted. Pinpointing the exact step that fails is one of the most effective ways not to repeat the error.",
+"Modelo 3D de {0}: {1}": "3D model of {0}: {1}",
+"Modelo 3D de {0}: geometría {1}": "3D model of {0}: {1} geometry",
+"Celda unidad {0}": "{0} unit cell",
+"Racha: {0} día(s) seguidos": "Streak: {0} day(s) in a row",
+"Practicar un poco cada día rinde más que mucho de golpe (práctica espaciada).": "A little practice every day pays off more than a lot at once (spaced practice).",
+"conseguido": "earned",
+"pendiente": "pending",
+"Marca tu seguridad antes de comprobar y aquí verás si lo que crees saber coincide con lo que sabes.": "Mark how sure you are before checking and here you will see whether what you think you know matches what you know.",
+"Cien núcleos: cada uno se desintegra al azar, pero en conjunto siguen la curva. Quedan {0} de 100 (la curva predice {1}).": "One hundred nuclei: each decays at random, but together they follow the curve. {0} of 100 remain (the curve predicts {1}).",
+"Quedan {0} de 100 núcleos": "{0} of 100 nuclei remain",
+"Los lóbulos naranjas punteados son pares libres: no se ven en la forma de la molécula, pero empujan a los enlaces.": "The dotted orange lobes are lone pairs: they do not show in the molecule's shape, but they push the bonds.",
+"Ver en 3D ayuda a pasar del dibujo plano a la forma real; la visualización espacial predice el rendimiento en química y se entrena.": "Seeing it in 3D helps you move from the flat drawing to the real shape; spatial visualisation predicts performance in chemistry and can be trained.",
+"Tipo de red": "Lattice type",
+"NaCl (sal gema)": "NaCl (rock salt)",
+"Unidades NaCl por celda": "NaCl units per cell",
+"Átomos por celda": "Atoms per cell",
+"Fracción de empaquetamiento": "Packing fraction",
+"Solo vértices: 8 × 1/8 = 1 átomo. Mucho hueco libre: casi ningún metal la adopta (el polonio sí).": "Corners only: 8 × 1/8 = 1 atom. Lots of empty space: almost no metal adopts it (polonium does).",
+"Vértices + uno en el centro (naranja): 8 × 1/8 + 1 = 2. Ejemplos: Fe α, Na, K, Cr.": "Corners + one in the centre (orange): 8 × 1/8 + 1 = 2. Examples: α-Fe, Na, K, Cr.",
+"Vértices + centros de las caras (azules): 8 × 1/8 + 6 × 1/2 = 4. Ejemplos: Cu, Ag, Au, Al.": "Corners + face centres (blue): 8 × 1/8 + 6 × 1/2 = 4. Examples: Cu, Ag, Au, Al.",
+"Dos redes FCC interpenetradas: cada Na⁺ está rodeado por 6 Cl⁻ en octaedro, y viceversa.": "Two interpenetrating FCC lattices: each Na⁺ is surrounded octahedrally by 6 Cl⁻, and vice versa.",
+"Celda de NaCl": "NaCl cell",
+"Elemento": "Element",
+"Reproducir": "Play",
+"Electrón anterior": "Previous electron",
+"Electrón siguiente": "Next electron",
+"{0} de {1} electrones": "{0} of {1} electrons",
+"Excepción: un electrón pasa de ns a (n−1)d porque la subcapa d semillena o llena es más estable. La regla de llenado no lo predice: hay que saberlo.": "Exception: one electron moves from ns to (n−1)d because a half-filled or filled d subshell is more stable. The filling rule does not predict it: you have to know it.",
+"Orden de llenado (regla de Madelung, n + l): 1s 2s 2p 3s 3p 4s 3d 4p 5s 4d… En cada subcapa, primero un electrón en cada orbital con el mismo espín (regla de Hund) y después se aparean.": "Filling order (Madelung rule, n + l): 1s 2s 2p 3s 3p 4s 3d 4p 5s 4d… In each subshell, first one electron in each orbital with the same spin (Hund's rule), then they pair up.",
+"Valoras {0} mL de agua con Ca²⁺ 0,004 M usando EDTA 0,01 M a pH 10 con negro de eriocromo T.": "You titrate {0} mL of water containing 0.004 M Ca²⁺ with 0.01 M EDTA at pH 10 using Eriochrome Black T.",
+"1 · Predice:": "1 · Predict:",
+"¿a qué volumen de EDTA cambiará el color? (mL)": "at what EDTA volume will the colour change? (mL)",
+"Fijar predicción": "Lock in prediction",
+"Pista: estequiometría 1:1 entre Ca²⁺ y EDTA.": "Hint: 1:1 stoichiometry between Ca²⁺ and EDTA.",
+"2 · Observa:": "2 · Observe:",
+"añade EDTA y mira el color y la curva.": "add EDTA and watch the colour and the curve.",
+"EDTA añadido: {0} mL": "EDTA added: {0} mL",
+"Valorar automáticamente": "Titrate automatically",
+"Nueva predicción": "New prediction",
+"3 · Explica:": "3 · Explain:",
+"El viraje está en {0} mL: n(Ca²⁺) = 0,004 × 50 = 0,2 mmol = n(EDTA) = 0,01 × V. Tu predicción: {1} mL ({2} % de error). Antes del punto final el indicador está unido al Ca²⁺ (rojo vino); cuando el EDTA, que lo une más fuerte, lo captura todo, el indicador queda libre (azul).": "The end point is at {0} mL: n(Ca²⁺) = 0.004 × 50 = 0.2 mmol = n(EDTA) = 0.01 × V. Your prediction: {1} mL ({2} % error). Before the end point the indicator is bound to Ca²⁺ (wine red); when EDTA, which binds it more strongly, captures all of it, the indicator is released (blue).",
+"Disolución azul": "Blue solution",
+"Disolución rojo vino": "Wine-red solution",
+"Curva de valoración: pCa frente al volumen de EDTA": "Titration curve: pCa versus EDTA volume",
+"tu predicción": "your prediction",
+"Escribe un volumen entre 0 y 35 mL.": "Enter a volume between 0 and 35 mL.",
+"Metal": "Metal",
+"El calor excita electrones a niveles superiores; al volver emiten fotones de energías concretas (E = hc/λ). Por eso cada elemento tiene su color y sus líneas. Líneas aproximadas, en nm.": "Heat excites electrons to higher levels; when they fall back they emit photons of specific energies (E = hc/λ). That is why each element has its own colour and lines. Approximate lines, in nm.",
+"Espectro de emisión: líneas en {0} nm": "Emission spectrum: lines at {0} nm",
+"El potasio emite casi todo en el infrarrojo cercano (766 nm) y algo en violeta: se ve lila y el sodio lo enmascara; por eso se observa a través de un vidrio de cobalto.": "Potassium emits mostly in the near infrared (766 nm) and a little in the violet: it looks lilac and sodium masks it, which is why it is viewed through cobalt glass.",
+"Llama de color {0}": "{0} flame",
+"h1s2": "3D molecules and lattices, animated orbital filling, EDTA titration, flame test, periodic table and more.",
+"Mapa de dominio": "Mastery map",
+"mapa.help": "Each tile is a learning outcome from the course guide. Bronze from 40 % estimated mastery, silver from 70 % and gold from 90 %. No rankings: you only compete with yesterday's you.",
+"Logros": "Achievements",
+"¿Sabes lo que sabes?": "Do you know what you know?",
+"cal.help": "Accuracy by the confidence you marked before checking. If you are well calibrated, «Sure» should be right far more often than «Guessing».",
+"Moléculas 3D": "3D molecules",
+"Redes cristalinas": "Crystal lattices",
+"Llenado de orbitales": "Orbital filling",
+"Valoración con EDTA": "EDTA titration",
+"Ensayo a la llama": "Flame test",
+"Arrastra o usa las flechas para girar.": "Drag or use the arrow keys to rotate.",
+"Pausar giro": "Pause rotation",
+"Girar": "Rotate",
+"Vista inicial": "Reset view",
+"{0} cationes de carga +{1} y {2} aniones de carga −{3}: {4} cargas positivas y {4} negativas.": "{0} cations of charge +{1} and {2} anions of charge −{3}: {4} positive charges and {4} negative.",
+"Oro": "Gold",
+"Plata": "Silver",
+"Bronce": "Bronze",
+"Primer ejercicio": "First exercise",
+"Has empezado.": "You have started.",
+"Punto de partida": "Starting point",
+"Diagnóstico completado.": "Diagnostic completed.",
+"Constancia": "Consistency",
+"Tres días seguidos practicando.": "Three days in a row practising.",
+"Hábito": "Habit",
+"Siete días seguidos practicando.": "Seven days in a row practising.",
+"Formulador": "Formula writer",
+"Diez aciertos seguidos en formulación y nomenclatura.": "Ten correct answers in a row in formulas and nomenclature.",
+"Excepciones dominadas": "Exceptions mastered",
+"Configuración de nivel 3 correcta.": "Level 3 configuration correct.",
+"Requisito superado": "Requirement passed",
+"APTO en un simulacro de formulación.": "PASS in a formulation mock exam.",
+"Explorador 3D": "3D explorer",
+"Has girado 5 modelos distintos en el laboratorio.": "You have rotated 5 different models in the lab.",
+"Ojo de químico": "Chemist's eye",
+"Has predicho el punto final de la valoración con menos de un 5 % de error.": "You predicted the titration end point with less than 5 % error.",
+"Base sólida": "Solid foundation",
+"Los nueve RA por encima del 40 % de dominio.": "All nine LOs above 40 % mastery.",
+"Un RA por encima del 90 % de dominio.": "One LO above 90 % mastery.",
+"Bien calibrado": "Well calibrated",
+"Aciertas más del 80 % de lo que marcas como «Seguro» (mínimo 20).": "You get more than 80 % of what you mark as «Sure» right (minimum 20).",
+"Has completado un reto diario.": "You have completed a daily challenge.",
+"Simulaciones animadas (llenado de orbitales, valoración, desintegración): las animaciones superan a las imágenes estáticas, sobre todo cuando muestran el propio cambio.": "Animated simulations (orbital filling, titration, decay): animations beat static pictures, especially when they show the change itself.",
+"Por qué se animan solo los procesos (cómo se llena un orbital, cómo cae el pCa) y no lo que es estático.": "Why only processes are animated (how an orbital fills, how pCa drops) and not what is static.",
+"Modelos 3D que se giran: pasar del dibujo plano a la forma espacial es una dificultad central en química.": "Rotatable 3D models: moving from the flat drawing to the spatial shape is a central difficulty in chemistry.",
+"Gamificación moderada (mapa de dominio, reto diario, logros por dominio y hábito, sin rankings públicos): efecto pequeño-moderado y variable.": "Moderate gamification (mastery map, daily challenge, achievements for mastery and habit, no public rankings): small-to-moderate, variable effect.",
+"Autoexplicación: tras un fallo, localizar el paso que falló.": "Self-explanation: after an error, pinpoint the step that failed.",
+"Seguridad antes de comprobar: los errores cometidos con mucha seguridad se corrigen mejor (efecto de hipercorrección), y la calibración se puede ver.": "Confidence before checking: errors made with high confidence are corrected better (hypercorrection effect), and calibration becomes visible.",
+"Recuperación espaciada (repasos y racha diaria): espaciar las sesiones de recuperación mejora la retención.": "Spaced retrieval (reviews and daily streak): spacing retrieval sessions improves retention.",
+"Reto del día intercalado: mezclar tipos parecidos ayuda a distinguirlos.": "Interleaved daily challenge: mixing similar types helps tell them apart.",
+"Predecir antes de observar (valoración): intentarlo antes de la explicación prepara para entenderla.": "Predict before observing (titration): trying before the explanation prepares you to understand it.",
+"Por qué practicar parece más difícil que releer aunque se aprenda más.": "Why practising feels harder than rereading even though you learn more.",
+"Qué hay de nuevo en la 1.1 y por qué": "What is new in 1.1 and why",
+"Un cambio de timón hacia lo visual sin renunciar a lo que funciona: cada novedad se apoya en una revisión o metaanálisis (lista de arriba) y sirve a la práctica, no la sustituye.": "A turn towards the visual without giving up what works: each new feature rests on a review or meta-analysis (list above) and serves practice rather than replacing it.",
+"Límites de la versión 1.1: su efecto en esta asignatura no se ha medido todavía; la gamificación tiene efectos pequeños y variables; los modelos 3D usan ángulos ideales y longitudes de enlace aproximadas; la valoración usa una constante condicional fija a pH 10; las líneas de la llama son aproximadas.": "Limits of version 1.1: its effect in this course has not yet been measured; gamification has small and variable effects; the 3D models use ideal angles and approximate bond lengths; the titration uses a fixed conditional constant at pH 10; the flame lines are approximate."
 },
 "pt": {
 "Escribe un número (puedes usar coma decimal o notación 1,2e-3).": "Escreva um número (pode usar vírgula decimal ou notação 1,2e-3).",
@@ -2733,7 +2924,137 @@ const I18N = {
 "Revisión de técnicas: recuperación y espaciado, las de mayor utilidad.": "Revisão de técnicas: recuperação e espaçamento, as de maior utilidade.",
 "Modelo de dominio tipo Elo para elegir la dificultad.": "Modelo de domínio tipo Elo para escolher a dificuldade.",
 "Por qué la app NO adapta por «estilos de aprendizaje»: no hay evidencia que lo respalde.": "Porque é que a app NÃO se adapta a «estilos de aprendizagem»: não há evidência que o sustente.",
-"title": "InorgánicIA · Química Geral e Inorgânica, prática adaptativa corrigida por código"
+"title": "InorgánicIA · Química Geral e Inorgânica, prática adaptativa corrigida por código",
+"¡Reto del día completado: {0} de {1}!": "Desafio do dia concluído: {0} de {1}!",
+"Logro desbloqueado: {0}": "Conquista desbloqueada: {0}",
+"Modelo 3D de SF₄ (balancín), que puedes girar": "Modelo 3D de SF₄ (gangorra), que pode rodar",
+"Reto del día": "Desafio do dia",
+"5 ejercicios intercalados: 3 de tus tipos más flojos y 2 sorpresa.": "5 exercícios intercalados: 3 dos teus tipos mais fracos e 2 surpresa.",
+"{0} de {1} hechos": "{0} de {1} feitos",
+"Hecho: {0} de {1}": "Feito: {0} de {1}",
+"Volver a la ruta": "Voltar ao percurso",
+"Continuar el reto": "Continuar o desafio",
+"Empezar el reto": "Começar o desafio",
+"Ejercicio {0} de 5 del reto del día.": "Exercício {0} de 5 do desafio do dia.",
+"¿Qué seguridad tienes?": "Que segurança tens?",
+"Lo adivino": "Estou a adivinhar",
+"Creo que sí": "Acho que sim",
+"Seguro": "Tenho a certeza",
+"Estabas seguro y no era así. Precisamente estos errores, una vez corregidos, son los que mejor se recuerdan: vale la pena entenderlo bien.": "Tinhas a certeza e não era assim. São precisamente estes erros que, depois de corrigidos, melhor se recordam: vale a pena percebê-lo bem.",
+"Bloques de carga: las dos filas deben medir lo mismo (carga total cero).": "Blocos de carga: as duas filas devem ter o mesmo comprimento (carga total zero).",
+"Antes de seguir:": "Antes de continuar:",
+"¿en qué paso de la resolución estaba tu fallo?": "em que passo da resolução estava o teu erro?",
+"Paso {0}": "Passo {0}",
+"Fue un despiste": "Foi uma distração",
+"Anotado. Leer despacio el enunciado evita muchos despistes.": "Anotado. Ler o enunciado com calma evita muitas distrações.",
+"Anotado. Localizar el paso exacto que falla es una de las formas más eficaces de no repetir el error.": "Anotado. Localizar o passo exato que falha é uma das formas mais eficazes de não repetir o erro.",
+"Modelo 3D de {0}: {1}": "Modelo 3D de {0}: {1}",
+"Modelo 3D de {0}: geometría {1}": "Modelo 3D de {0}: geometria {1}",
+"Celda unidad {0}": "Célula unitária {0}",
+"Racha: {0} día(s) seguidos": "Sequência: {0} dia(s) seguidos",
+"Practicar un poco cada día rinde más que mucho de golpe (práctica espaciada).": "Praticar um pouco todos os dias rende mais do que muito de uma vez (prática espaçada).",
+"conseguido": "conseguido",
+"pendiente": "pendente",
+"Marca tu seguridad antes de comprobar y aquí verás si lo que crees saber coincide con lo que sabes.": "Marca a tua segurança antes de verificar e aqui verás se o que julgas saber coincide com o que sabes.",
+"Cien núcleos: cada uno se desintegra al azar, pero en conjunto siguen la curva. Quedan {0} de 100 (la curva predice {1}).": "Cem núcleos: cada um decai ao acaso, mas em conjunto seguem a curva. Restam {0} de 100 (a curva prevê {1}).",
+"Quedan {0} de 100 núcleos": "Restam {0} de 100 núcleos",
+"Los lóbulos naranjas punteados son pares libres: no se ven en la forma de la molécula, pero empujan a los enlaces.": "Os lóbulos laranja tracejados são pares isolados: não se veem na forma da molécula, mas empurram as ligações.",
+"Ver en 3D ayuda a pasar del dibujo plano a la forma real; la visualización espacial predice el rendimiento en química y se entrena.": "Ver em 3D ajuda a passar do desenho plano à forma real; a visualização espacial prevê o desempenho em química e pode ser treinada.",
+"Tipo de red": "Tipo de rede",
+"NaCl (sal gema)": "NaCl (sal-gema)",
+"Unidades NaCl por celda": "Unidades NaCl por célula",
+"Átomos por celda": "Átomos por célula",
+"Fracción de empaquetamiento": "Fração de empacotamento",
+"Solo vértices: 8 × 1/8 = 1 átomo. Mucho hueco libre: casi ningún metal la adopta (el polonio sí).": "Só vértices: 8 × 1/8 = 1 átomo. Muito espaço livre: quase nenhum metal a adota (o polónio sim).",
+"Vértices + uno en el centro (naranja): 8 × 1/8 + 1 = 2. Ejemplos: Fe α, Na, K, Cr.": "Vértices + um no centro (laranja): 8 × 1/8 + 1 = 2. Exemplos: Fe α, Na, K, Cr.",
+"Vértices + centros de las caras (azules): 8 × 1/8 + 6 × 1/2 = 4. Ejemplos: Cu, Ag, Au, Al.": "Vértices + centros das faces (azuis): 8 × 1/8 + 6 × 1/2 = 4. Exemplos: Cu, Ag, Au, Al.",
+"Dos redes FCC interpenetradas: cada Na⁺ está rodeado por 6 Cl⁻ en octaedro, y viceversa.": "Duas redes FCC interpenetradas: cada Na⁺ está rodeado por 6 Cl⁻ em octaedro, e vice-versa.",
+"Celda de NaCl": "Célula de NaCl",
+"Elemento": "Elemento",
+"Reproducir": "Reproduzir",
+"Electrón anterior": "Eletrão anterior",
+"Electrón siguiente": "Eletrão seguinte",
+"{0} de {1} electrones": "{0} de {1} eletrões",
+"Excepción: un electrón pasa de ns a (n−1)d porque la subcapa d semillena o llena es más estable. La regla de llenado no lo predice: hay que saberlo.": "Exceção: um eletrão passa de ns para (n−1)d porque a subcamada d semipreenchida ou preenchida é mais estável. A regra de preenchimento não o prevê: é preciso sabê-lo.",
+"Orden de llenado (regla de Madelung, n + l): 1s 2s 2p 3s 3p 4s 3d 4p 5s 4d… En cada subcapa, primero un electrón en cada orbital con el mismo espín (regla de Hund) y después se aparean.": "Ordem de preenchimento (regra de Madelung, n + l): 1s 2s 2p 3s 3p 4s 3d 4p 5s 4d… Em cada subcamada, primeiro um eletrão em cada orbital com o mesmo spin (regra de Hund) e depois emparelham.",
+"Valoras {0} mL de agua con Ca²⁺ 0,004 M usando EDTA 0,01 M a pH 10 con negro de eriocromo T.": "Titulas {0} mL de água com Ca²⁺ 0,004 M usando EDTA 0,01 M a pH 10 com negro de eriocromo T.",
+"1 · Predice:": "1 · Prevê:",
+"¿a qué volumen de EDTA cambiará el color? (mL)": "a que volume de EDTA mudará a cor? (mL)",
+"Fijar predicción": "Fixar previsão",
+"Pista: estequiometría 1:1 entre Ca²⁺ y EDTA.": "Pista: estequiometria 1:1 entre Ca²⁺ e EDTA.",
+"2 · Observa:": "2 · Observa:",
+"añade EDTA y mira el color y la curva.": "adiciona EDTA e observa a cor e a curva.",
+"EDTA añadido: {0} mL": "EDTA adicionado: {0} mL",
+"Valorar automáticamente": "Titular automaticamente",
+"Nueva predicción": "Nova previsão",
+"3 · Explica:": "3 · Explica:",
+"El viraje está en {0} mL: n(Ca²⁺) = 0,004 × 50 = 0,2 mmol = n(EDTA) = 0,01 × V. Tu predicción: {1} mL ({2} % de error). Antes del punto final el indicador está unido al Ca²⁺ (rojo vino); cuando el EDTA, que lo une más fuerte, lo captura todo, el indicador queda libre (azul).": "A viragem está em {0} mL: n(Ca²⁺) = 0,004 × 50 = 0,2 mmol = n(EDTA) = 0,01 × V. A tua previsão: {1} mL ({2} % de erro). Antes do ponto final o indicador está ligado ao Ca²⁺ (vermelho vinho); quando o EDTA, que o liga mais fortemente, o captura todo, o indicador fica livre (azul).",
+"Disolución azul": "Solução azul",
+"Disolución rojo vino": "Solução vermelho vinho",
+"Curva de valoración: pCa frente al volumen de EDTA": "Curva de titulação: pCa em função do volume de EDTA",
+"tu predicción": "a tua previsão",
+"Escribe un volumen entre 0 y 35 mL.": "Escreve um volume entre 0 e 35 mL.",
+"Metal": "Metal",
+"El calor excita electrones a niveles superiores; al volver emiten fotones de energías concretas (E = hc/λ). Por eso cada elemento tiene su color y sus líneas. Líneas aproximadas, en nm.": "O calor excita eletrões para níveis superiores; ao voltar emitem fotões de energias concretas (E = hc/λ). Por isso cada elemento tem a sua cor e as suas linhas. Linhas aproximadas, em nm.",
+"Espectro de emisión: líneas en {0} nm": "Espetro de emissão: linhas em {0} nm",
+"El potasio emite casi todo en el infrarrojo cercano (766 nm) y algo en violeta: se ve lila y el sodio lo enmascara; por eso se observa a través de un vidrio de cobalto.": "O potássio emite quase tudo no infravermelho próximo (766 nm) e algo no violeta: vê-se lilás e o sódio mascara-o; por isso observa-se através de um vidro de cobalto.",
+"Llama de color {0}": "Chama de cor {0}",
+"h1s2": "Moléculas e redes em 3D, preenchimento de orbitais animado, titulação com EDTA, ensaio de chama, tabela periódica e mais.",
+"Mapa de dominio": "Mapa de domínio",
+"mapa.help": "Cada casa é um resultado de aprendizagem do guia. Bronze a partir de 40 % de domínio estimado, prata a partir de 70 % e ouro a partir de 90 %. Sem rankings: só competes com o teu eu de ontem.",
+"Logros": "Conquistas",
+"¿Sabes lo que sabes?": "Sabes o que sabes?",
+"cal.help": "Percentagem de acerto segundo a segurança que marcaste antes de verificar. Se estiveres bem calibrado, «Tenho a certeza» deve acertar muito mais do que «Estou a adivinhar».",
+"Moléculas 3D": "Moléculas 3D",
+"Redes cristalinas": "Redes cristalinas",
+"Llenado de orbitales": "Preenchimento de orbitais",
+"Valoración con EDTA": "Titulação com EDTA",
+"Ensayo a la llama": "Ensaio de chama",
+"Arrastra o usa las flechas para girar.": "Arrasta ou usa as setas para rodar.",
+"Pausar giro": "Pausar rotação",
+"Girar": "Rodar",
+"Vista inicial": "Vista inicial",
+"{0} cationes de carga +{1} y {2} aniones de carga −{3}: {4} cargas positivas y {4} negativas.": "{0} catiões de carga +{1} e {2} aniões de carga −{3}: {4} cargas positivas e {4} negativas.",
+"Oro": "Ouro",
+"Plata": "Prata",
+"Bronce": "Bronze",
+"Primer ejercicio": "Primeiro exercício",
+"Has empezado.": "Começaste.",
+"Punto de partida": "Ponto de partida",
+"Diagnóstico completado.": "Diagnóstico concluído.",
+"Constancia": "Constância",
+"Tres días seguidos practicando.": "Três dias seguidos a praticar.",
+"Hábito": "Hábito",
+"Siete días seguidos practicando.": "Sete dias seguidos a praticar.",
+"Formulador": "Formulador",
+"Diez aciertos seguidos en formulación y nomenclatura.": "Dez acertos seguidos em formulação e nomenclatura.",
+"Excepciones dominadas": "Exceções dominadas",
+"Configuración de nivel 3 correcta.": "Configuração de nível 3 correta.",
+"Requisito superado": "Requisito superado",
+"APTO en un simulacro de formulación.": "APTO num simulado de formulação.",
+"Explorador 3D": "Explorador 3D",
+"Has girado 5 modelos distintos en el laboratorio.": "Rodaste 5 modelos diferentes no laboratório.",
+"Ojo de químico": "Olho de químico",
+"Has predicho el punto final de la valoración con menos de un 5 % de error.": "Previste o ponto final da titulação com menos de 5 % de erro.",
+"Base sólida": "Base sólida",
+"Los nueve RA por encima del 40 % de dominio.": "Os nove RA acima de 40 % de domínio.",
+"Un RA por encima del 90 % de dominio.": "Um RA acima de 90 % de domínio.",
+"Bien calibrado": "Bem calibrado",
+"Aciertas más del 80 % de lo que marcas como «Seguro» (mínimo 20).": "Acertas mais de 80 % do que marcas como «Tenho a certeza» (mínimo 20).",
+"Has completado un reto diario.": "Concluíste um desafio diário.",
+"Simulaciones animadas (llenado de orbitales, valoración, desintegración): las animaciones superan a las imágenes estáticas, sobre todo cuando muestran el propio cambio.": "Simulações animadas (preenchimento de orbitais, titulação, decaimento): as animações superam as imagens estáticas, sobretudo quando mostram a própria mudança.",
+"Por qué se animan solo los procesos (cómo se llena un orbital, cómo cae el pCa) y no lo que es estático.": "Porque só se animam os processos (como se preenche uma orbital, como cai o pCa) e não o que é estático.",
+"Modelos 3D que se giran: pasar del dibujo plano a la forma espacial es una dificultad central en química.": "Modelos 3D que se rodam: passar do desenho plano à forma espacial é uma dificuldade central em química.",
+"Gamificación moderada (mapa de dominio, reto diario, logros por dominio y hábito, sin rankings públicos): efecto pequeño-moderado y variable.": "Gamificação moderada (mapa de domínio, desafio diário, conquistas por domínio e hábito, sem rankings públicos): efeito pequeno a moderado e variável.",
+"Autoexplicación: tras un fallo, localizar el paso que falló.": "Autoexplicação: depois de um erro, localizar o passo que falhou.",
+"Seguridad antes de comprobar: los errores cometidos con mucha seguridad se corrigen mejor (efecto de hipercorrección), y la calibración se puede ver.": "Segurança antes de verificar: os erros cometidos com muita segurança corrigem-se melhor (efeito de hipercorreção), e a calibração torna-se visível.",
+"Recuperación espaciada (repasos y racha diaria): espaciar las sesiones de recuperación mejora la retención.": "Recuperação espaçada (revisões e sequência diária): espaçar as sessões de recuperação melhora a retenção.",
+"Reto del día intercalado: mezclar tipos parecidos ayuda a distinguirlos.": "Desafio do dia intercalado: misturar tipos parecidos ajuda a distingui-los.",
+"Predecir antes de observar (valoración): intentarlo antes de la explicación prepara para entenderla.": "Prever antes de observar (titulação): tentar antes da explicação prepara para a compreender.",
+"Por qué practicar parece más difícil que releer aunque se aprenda más.": "Porque praticar parece mais difícil do que reler, embora se aprenda mais.",
+"Qué hay de nuevo en la 1.1 y por qué": "O que há de novo na 1.1 e porquê",
+"Un cambio de timón hacia lo visual sin renunciar a lo que funciona: cada novedad se apoya en una revisión o metaanálisis (lista de arriba) y sirve a la práctica, no la sustituye.": "Uma viragem para o visual sem abdicar do que funciona: cada novidade apoia-se numa revisão ou meta-análise (lista acima) e serve a prática, não a substitui.",
+"Límites de la versión 1.1: su efecto en esta asignatura no se ha medido todavía; la gamificación tiene efectos pequeños y variables; los modelos 3D usan ángulos ideales y longitudes de enlace aproximadas; la valoración usa una constante condicional fija a pH 10; las líneas de la llama son aproximadas.": "Limites da versão 1.1: o seu efeito nesta unidade curricular ainda não foi medido; a gamificação tem efeitos pequenos e variáveis; os modelos 3D usam ângulos ideais e comprimentos de ligação aproximados; a titulação usa uma constante condicional fixa a pH 10; as linhas da chama são aproximadas."
 }
 };
 
@@ -3390,16 +3711,16 @@ const METALES_CEL = [['Po', 'cs', 335.9], ['Fe', 'bcc', 286.7], ['Na', 'bcc', 42
 const CEL = {cs: {z: 1, nc: 6, ef: 52}, bcc: {z: 2, nc: 8, ef: 68}, fcc: {z: 4, nc: 12, ef: 74}};
 const nomCel = k => ({cs: t('cúbica simple'), bcc: t('cúbica centrada en el cuerpo'), fcc: t('cúbica centrada en las caras')}[k]);
 G.celda = {ra: 'RA05', bloom: 'aplicar', nombre: 'Celda unidad y densidad', make(r, lvl) {
-  const [sym, k, a] = r.pick(METALES_CEL), c = CEL[k];
+  const [sym, k, a] = r.pick(METALES_CEL), c = CEL[k], conRed = it => Object.assign(it, {red: k});
   if (lvl === 0) {
     const q = r.pick(['z', 'nc']);
-    return itNum(r, {enun: q === 'z' ? t('¿Cuántos átomos hay por celda unidad en una red {0}?', nomCel(k)) : t('¿Cuál es el número de coordinación en una red {0}?', nomCel(k)), valor: c[q], tol: 0, abs: 0.01, sig: 2,
-      pasos: [t('Cúbica simple: 8 vértices × 1/8 = 1 átomo; NC 6; 52 % de ocupación.'), t('Centrada en el cuerpo: 8 × 1/8 + 1 = 2; NC 8; 68 %.'), t('Centrada en las caras: 8 × 1/8 + 6 × 1/2 = 4; NC 12; 74 %.')]});
+    return conRed(itNum(r, {enun: q === 'z' ? t('¿Cuántos átomos hay por celda unidad en una red {0}?', nomCel(k)) : t('¿Cuál es el número de coordinación en una red {0}?', nomCel(k)), valor: c[q], tol: 0, abs: 0.01, sig: 2,
+      pasos: [t('Cúbica simple: 8 vértices × 1/8 = 1 átomo; NC 6; 52 % de ocupación.'), t('Centrada en el cuerpo: 8 × 1/8 + 1 = 2; NC 8; 68 %.'), t('Centrada en las caras: 8 × 1/8 + 6 × 1/2 = 4; NC 12; 74 %.')]}));
   }
   const M = MASA[sym], acm = a * 1e-10, rho = c.z * M / (NA * acm ** 3);
-  return itNum(r, {enun: t('El {0} cristaliza en una red {1} con arista a = {2} pm. Calcula su densidad (M = {3} g/mol).', esc(nomEl(sym)), nomCel(k), fmt(a, 4), fmt(M, 5)), valor: rho, unidad: 'g/cm³', tol: 0.015,
+  return conRed(itNum(r, {enun: t('El {0} cristaliza en una red {1} con arista a = {2} pm. Calcula su densidad (M = {3} g/mol).', esc(nomEl(sym)), nomCel(k), fmt(a, 4), fmt(M, 5)), valor: rho, unidad: 'g/cm³', tol: 0.015,
     errs: Object.values(CEL).filter(x => x.z !== c.z).map(x => ({v: x.z * M / (NA * acm ** 3), msg: t('Has usado {0} átomo(s) por celda; en esta red hay {1}.', x.z, c.z)})),
-    pasos: [t('ρ = Z·M / (N_A·a³)'), t('Z = {0} átomos por celda; a = {1} pm = {2} cm', c.z, fmt(a, 4), fmt(acm, 4)), t('ρ = {0}·{1} / ({2}·({3})³)', c.z, fmt(M, 5), '6,022·10²³', fmt(acm, 4))]});
+    pasos: [t('ρ = Z·M / (N_A·a³)'), t('Z = {0} átomos por celda; a = {1} pm = {2} cm', c.z, fmt(a, 4), fmt(acm, 4)), t('ρ = {0}·{1} / ({2}·({3})³)', c.z, fmt(M, 5), '6,022·10²³', fmt(acm, 4))]}));
 }};
 
 /* ════════ RA06 · Química descriptiva y aplicaciones biosanitarias ════════ */
@@ -3463,8 +3784,8 @@ G.complejo = {ra: 'RA07', bloom: 'aplicar', nombre: 'Estado de oxidación, núme
 G.complejo_nombre = {ra: 'RA07', bloom: 'aplicar', nombre: 'Nomenclatura de complejos', make(r, lvl) {
   const x = complejo(r.pick(COMPLEJOS)); const ok = nombreComplejo(x);
   const ko = [...new Set([nombreComplejo(x, LANG, {ox: x.ox + 1}), nombreComplejo(x, LANG, {ato: x.q >= 0 && ATO[x.m] ? true : false}), nombreComplejo(x, LANG, {ox: Math.max(0, x.ox - 1)}), nombreComplejo(x, LANG, {cuenta: true})])].filter(n => n !== ok);
-  return itMCQ(r, {enun: t('¿Cuál es el nombre IUPAC 2005 de {0}?', S_(x.form)), ok: esc(ok), ko: ko.map(esc),
-    pasos: [t('Los ligandos se nombran en orden alfabético (sin contar los prefijos multiplicadores) y después el metal.'), t('Ligandos aniónicos terminados en -ido (clorido, cianido, hidroxido); neutros: acua, ammina, carbonilo.'), x.q < 0 ? t('El complejo es aniónico: el metal termina en -ato ({0}).', ATO[x.m][_LI[LANG] ?? 0]) : t('El complejo no es aniónico: el metal conserva su nombre.'), t('Estado de oxidación del metal: {0}.', x.ox)]});
+  return Object.assign(itMCQ(r, {enun: t('¿Cuál es el nombre IUPAC 2005 de {0}?', S_(x.form)), ok: esc(ok), ko: ko.map(esc),
+    pasos: [t('Los ligandos se nombran en orden alfabético (sin contar los prefijos multiplicadores) y después el metal.'), t('Ligandos aniónicos terminados en -ido (clorido, cianido, hidroxido); neutros: acua, ammina, carbonilo.'), x.q < 0 ? t('El complejo es aniónico: el metal termina en -ato ({0}).', ATO[x.m][_LI[LANG] ?? 0]) : t('El complejo no es aniónico: el metal conserva su nombre.'), t('Estado de oxidación del metal: {0}.', x.ox)]}), {cx: x});
 }};
 
 /* ════════ RA08 · Material, técnicas y seguridad ════════ */
@@ -3636,9 +3957,155 @@ function analitica(registros) {
   }).sort((x, y) => x.p - y.p);
 }
 
+/* ══ Motor visual de InorgánicIA (sin librerías: funciona sin conexión).
+   · Visor 3D propio en SVG: se gira arrastrando o con las flechas del teclado; se pinta por profundidad con sombreado.
+   · Constructores de modelos 3D: moléculas TRPECV, redes cristalinas y complejos de coordinación (coordenadas ideales calculadas).
+   · Simulaciones: llenado de orbitales, valoración complexométrica, ensayo a la llama, desintegración aleatoria y bloques de carga. ══ */
+const CPK = {H: '#FFFFFF', C: '#4A5160', N: '#3B5BDB', O: '#E8312A', F: '#7CCB4A', Cl: '#1FA34A', Br: '#A62929', I: '#8E2C9E', S: '#E6C21F', P: '#FF8000', B: '#F4A4A4', Be: '#A8D400', Xe: '#3FA7BE', Al: '#B9A4A4', Si: '#D9A066',
+  Co: '#E37B9A', Cu: '#C88033', Fe: '#D9622B', Ni: '#45B045', Pt: '#B9BCD3', Zn: '#7D80B0', Ag: '#A9A9A9', Cr: '#7F8FC2', Na: '#9B59D0', K: '#7E3AC2', Cs: '#5B2A86', Mg: '#5FB34C', Ca: '#3DAA66', A: '#0F2237', X: '#0E7C6B'};
+const RAD = {H: 0.17, A: 0.3, X: 0.24};
+const reducido = () => typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
+const norm3 = v => { const l = Math.hypot(...v) || 1; return v.map(x => x / l); };
+/* ── visor 3D ── */
+function visor3D(host, modelo, {etiqueta = '', auto = true, alto = 300} = {}) {
+  if (!host) return;
+  const id = 'v' + Math.random().toString(36).slice(2, 7);
+  let yaw = 0.6, pitch = -0.35, arr = null, vivo = true, ultimo = 0;
+  const cols = [...new Set(modelo.atomos.map(a => a.color || CPK[a.el] || '#999'))];
+  host.innerHTML = `<div class="nu-v3"><svg viewBox="-1.45 -1.45 2.9 2.9" style="height:${alto}px" role="img" tabindex="0" aria-label="${esc(etiqueta)}. ${esc(t('Arrastra o usa las flechas para girar.'))}"><title>${esc(etiqueta)}</title><defs>${cols.map((c, i) => `<radialGradient id="${id}g${i}" cx="35%" cy="30%" r="70%"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset=".35" stop-color="${c}"/><stop offset="1" stop-color="${c}" stop-opacity="1"/></radialGradient>`).join('')}</defs><g class="nu-v3g"></g></svg><div class="nu-v3c"><button type="button" class="btn btn-sm btn-ghost" data-v3="auto">${auto && !reducido() ? esc(t('Pausar giro')) : esc(t('Girar'))}</button><button type="button" class="btn btn-sm btn-ghost" data-v3="reset">${esc(t('Vista inicial'))}</button></div></div>`;
+  const svg = host.querySelector('svg'), g = host.querySelector('.nu-v3g'); let girar = auto && !reducido();
+  const gid = c => `url(#${id}g${cols.indexOf(c)})`;
+  function pinta() {
+    const cy = Math.cos(yaw), sy = Math.sin(yaw), cp = Math.cos(pitch), sp = Math.sin(pitch);
+    const P = ([x, y, z]) => { const x1 = cy * x + sy * z, z1 = -sy * x + cy * z, y1 = cp * y - sp * z1, z2 = sp * y + cp * z1; const k = 1 / (1 - z2 * 0.12); return [x1 * k, y1 * k, z2, k]; };
+    const pa = modelo.atomos.map(a => P(a.p)), items = [];
+    for (const [i, j, tipo] of modelo.enlaces || []) { const a = pa[i], b = pa[j]; items.push({z: (a[2] + b[2]) / 2 - 0.01, s: `<line x1="${a[0].toFixed(3)}" y1="${(-a[1]).toFixed(3)}" x2="${b[0].toFixed(3)}" y2="${(-b[1]).toFixed(3)}" stroke="${tipo === 'arista' ? '#9DB0C4' : '#5D6B7A'}" stroke-width="${tipo === 'arista' ? 0.018 : 0.07 * (a[3] + b[3]) / 2}" stroke-linecap="round" ${tipo === 'arista' ? 'stroke-dasharray="0.05 0.04"' : ''}/>`}); }
+    modelo.atomos.forEach((a, i) => { const [x, y, z, k] = pa[i]; const r = (a.r || RAD[a.el] || 0.26) * k, c = a.color || CPK[a.el] || '#999';
+      if (a.lp) items.push({z, s: `<circle cx="${x.toFixed(3)}" cy="${(-y).toFixed(3)}" r="${r.toFixed(3)}" fill="#E4572E" fill-opacity=".28" stroke="#E4572E" stroke-width="0.012" stroke-dasharray="0.04 0.03"/><text x="${x.toFixed(3)}" y="${(-y + 0.05).toFixed(3)}" font-size="${(0.16 * k).toFixed(3)}" text-anchor="middle" fill="#B33A17">••</text>`});
+      else items.push({z, s: `<circle cx="${x.toFixed(3)}" cy="${(-y).toFixed(3)}" r="${r.toFixed(3)}" fill="${gid(c)}" stroke="rgba(15,34,55,.35)" stroke-width="0.01"/>${a.label !== '' ? `<text x="${x.toFixed(3)}" y="${(-y + r * 0.32).toFixed(3)}" font-size="${(Math.min(0.2, r * 0.85)).toFixed(3)}" text-anchor="middle" font-weight="700" font-family="system-ui,sans-serif" fill="${['#FFFFFF', '#E6C21F', '#A8D400', '#7CCB4A', '#F4A4A4', '#B9BCD3', '#B9A4A4', '#A9A9A9', '#D9A066'].includes(c) ? '#0F2237' : '#fff'}">${esc(a.label ?? a.el)}</text>` : ''}`}); });
+    items.sort((a, b) => a.z - b.z); g.innerHTML = items.map(x => x.s).join('');
+  }
+  function bucle(ts) { if (!vivo) return; if (!host.isConnected) { vivo = false; return; } if (girar && ts - ultimo > 30 && svg.getClientRects().length && !document.hidden) { yaw += 0.012; pinta(); ultimo = ts; } requestAnimationFrame(bucle); }
+  svg.addEventListener('pointerdown', e => { arr = [e.clientX, e.clientY]; svg.setPointerCapture(e.pointerId); });
+  svg.addEventListener('pointermove', e => { if (!arr) return; yaw += (e.clientX - arr[0]) * 0.012; pitch = Math.max(-1.5, Math.min(1.5, pitch + (e.clientY - arr[1]) * 0.012)); arr = [e.clientX, e.clientY]; pinta(); });
+  svg.addEventListener('pointerup', () => { arr = null; });
+  svg.addEventListener('keydown', e => { const d = {ArrowLeft: [-0.15, 0], ArrowRight: [0.15, 0], ArrowUp: [0, -0.15], ArrowDown: [0, 0.15]}[e.key]; if (d) { e.preventDefault(); yaw += d[0]; pitch = Math.max(-1.5, Math.min(1.5, pitch + d[1])); pinta(); } });
+  host.querySelector('[data-v3=auto]').onclick = e => { girar = !girar; e.target.textContent = girar ? t('Pausar giro') : t('Girar'); };
+  host.querySelector('[data-v3=reset]').onclick = () => { yaw = 0.6; pitch = -0.35; pinta(); };
+  pinta(); requestAnimationFrame(bucle);
+  return {pinta};
+}
+/* ── modelos 3D ── */
+const T4 = [[1, 1, 1], [-1, -1, 1], [-1, 1, -1], [1, -1, -1]].map(norm3);
+/* huecos de cada número estérico en el orden en que los ocupan los pares libres (ecuador en la bipirámide, enfrentados en el octaedro) */
+const HUECOS3 = {2: [[1, 0, 0], [-1, 0, 0]], 3: [[0, 1, 0], [0.866, -0.5, 0], [-0.866, -0.5, 0]], 4: [T4[0], T4[1], T4[2], T4[3]],
+  5: [[1, 0, 0], [-0.5, 0, 0.866], [-0.5, 0, -0.866], [0, 1, 0], [0, -1, 0]], 6: [[0, 1, 0], [0, -1, 0], [1, 0, 0], [-1, 0, 0], [0, 0, 1], [0, 0, -1]]};
+function modeloMolecula(m) {
+  const x = trpecv(m), H = HUECOS3[x.sn], atomos = [{p: [0, 0, 0], el: x.central, r: ['Xe', 'I', 'Br', 'P', 'S', 'Cl'].includes(x.central) ? 0.34 : 0.3}], enlaces = [];
+  H.forEach((d, i) => { if (i < x.E) atomos.push({p: d.map(v => v * 0.62), lp: true, r: 0.24}); });
+  const ligs = m[2];
+  H.slice(x.E).forEach((d, i) => { const el = ligs[i]; const L = el === 'H' ? 0.82 : 1.12; atomos.push({p: d.map(v => v * L), el, r: el === 'H' ? 0.17 : ['I', 'Br'].includes(el) ? 0.3 : 0.25}); enlaces.push([0, atomos.length - 1]); });
+  return {atomos, enlaces, info: x};
+}
+function modeloAXE(X, E) {
+  const H = HUECOS3[X + E], atomos = [{p: [0, 0, 0], el: 'A', label: 'A', r: 0.3}], enlaces = [];
+  H.forEach((d, i) => { if (i < E) atomos.push({p: d.map(v => v * 0.62), lp: true, r: 0.24}); else { atomos.push({p: d.map(v => v * 1.1), el: 'X', label: 'X', r: 0.24}); enlaces.push([0, atomos.length - 1]); } });
+  return {atomos, enlaces};
+}
+function modeloRed(tipo) {
+  const a = 0.85, atomos = [], enlaces = [], esq = [];
+  for (const x of [-a, a]) for (const y of [-a, a]) for (const z of [-a, a]) esq.push([x, y, z]);
+  if (tipo === 'nacl') {
+    for (const x of [-a, 0, a]) for (const y of [-a, 0, a]) for (const z of [-a, 0, a]) { const s = Math.round((x + y + z) / a) % 2 === 0; atomos.push({p: [x, y, z], el: s ? 'Cl' : 'Na', r: s ? 0.25 : 0.15, label: s ? 'Cl⁻' : 'Na⁺'}); }
+  } else {
+    esq.forEach(p => atomos.push({p, el: 'Cu', r: tipo === 'cs' ? 0.42 : tipo === 'bcc' ? 0.36 : 0.3, label: '', color: '#C88033'}));
+    if (tipo === 'bcc') atomos.push({p: [0, 0, 0], el: 'Cu', r: 0.36, label: '', color: '#E4572E'});
+    if (tipo === 'fcc') for (const [i, s] of [[0, -a], [0, a], [1, -a], [1, a], [2, -a], [2, a]]) { const p = [0, 0, 0]; p[i] = s; atomos.push({p, el: 'Cu', r: 0.3, label: '', color: '#1F6FB2'}); }
+  }
+  const base = atomos.length; esq.forEach(p => atomos.push({p, lp: false, r: 0.001, label: '', color: 'transparent'}));
+  for (let i = 0; i < 8; i++) for (let j = i + 1; j < 8; j++) { const d = esq[i].reduce((s, v, k) => s + (v !== esq[j][k] ? 1 : 0), 0); if (d === 1) enlaces.push([base + i, base + j, 'arista']); }
+  return {atomos, enlaces};
+}
+const DONOR = {NH3: 'N', H2O: 'O', Cl: 'Cl', CN: 'C', OH: 'O', CO: 'C', en: 'N', ox: 'O', F: 'F'};
+function modeloComplejo(c) {
+  const x = complejo(c), dirs = {oct: HUECOS3[6], tet: T4, pc: [[1, 0, 0], [-1, 0, 0], [0, 0, 1], [0, 0, -1]], lin: HUECOS3[2]}[x.g];
+  const donantes = []; x.ligs.forEach(([l, n]) => { for (let k = 0; k < n * LIG[l].d; k++) donantes.push(l); });
+  const atomos = [{p: [0, 0, 0], el: x.m, r: 0.34}], enlaces = [];
+  dirs.forEach((d, i) => { const l = donantes[i]; if (!l) return; atomos.push({p: d.map(v => v * 1.08), el: DONOR[l], r: 0.24, label: ['en', 'ox'].includes(l) ? DONOR[l] : l.replace(/(\d)/g, m => '₀₁₂₃₄₅₆₇₈₉'[m])}); enlaces.push([0, atomos.length - 1]); });
+  /* ligandos bidentados: une los dos átomos dadores contiguos */
+  if (x.ligs.some(([l]) => LIG[l].d === 2)) for (let i = 1; i < atomos.length; i += 2) if (atomos[i + 1]) enlaces.push([i, i + 1, 'arista']);
+  return {atomos, enlaces, info: x};
+}
+
+/* ── llenado de orbitales animado (regla de Madelung + Hund) ── */
+function pasosLlenado(z) {
+  const fin = configZ(z), orden = ORDEN_AUFBAU.filter(s => fin[s] || ORDEN_AUFBAU.indexOf(s) <= Math.max(...Object.keys(fin).map(k => ORDEN_AUFBAU.indexOf(k))));
+  const pasos = [], o = {}; let e = 0;
+  for (const s of ORDEN_AUFBAU) { const cap = CAP[s[1]], n = Math.min(z - e, cap); for (let k = 0; k < n; k++) { o[s] = (o[s] || 0) + 1; pasos.push({...o}); } e += n; if (e >= z) break; }
+  if (EXCEPCIONES[z]) pasos.push({...configZ(z), _exc: true});
+  return {pasos, orden};
+}
+
+/* ── valoración complexométrica de Ca²⁺ con EDTA a pH 10 (modelo de equilibrio con constante condicional) ── */
+const LOGK_CAY = 10.65, ALFA_Y4_PH10 = 0.36;   // constante de formación de CaY²⁻ y fracción de Y⁴⁻ a pH 10 (valores de tabla habituales)
+function pCa(V, {C0 = 0.004, V0 = 50, Ct = 0.01} = {}) {
+  const K = Math.pow(10, LOGK_CAY) * ALFA_Y4_PH10, nCa = C0 * V0, nY = Ct * V, Vt = V0 + V;
+  const cCa = nCa / Vt, cY = nY / Vt;
+  /* resolver x = [Ca2+] libre: K = (cY_comp)/([Ca][Y']) con balance: [CaY] = cCa − x, [Y'] = cY − cCa + x */
+  const a = K, b = 1 + K * (cY - cCa), c = -cCa; const x = (-b + Math.sqrt(b * b - 4 * a * c)) / (2 * a);
+  return -Math.log10(Math.max(x, 1e-14));
+}
+/* color de la disolución con negro de eriocromo T: rojo vino con metal libre, azul cuando el EDTA lo ha capturado */
+function colorNET(V, Veq) { const f = Math.max(0, Math.min(1, (V - Veq * 0.97) / (Veq * 0.05))); const mix = (a, b) => Math.round(a + (b - a) * f); return `rgb(${mix(139, 31)},${mix(30, 78)},${mix(63, 158)})`; }
+
+/* ── ensayo a la llama: color y longitud de onda dominante aproximada (nm) ── */
+const LLAMA_VIS = {Na: ['#FFB000', [589]], K: ['#B57EDC', [404, 766]], Li: ['#D3123D', [610, 671]], Ca: ['#FF5A1F', [622]], Sr: ['#E0001B', [606, 650]], Ba: ['#9ACD32', [524, 554]], Cu: ['#14B39A', [510, 525]]};
+function hexDeLambda(nm) { let r = 0, g = 0, b = 0; if (nm < 440) { r = -(nm - 440) / 60; b = 1; } else if (nm < 490) { g = (nm - 440) / 50; b = 1; } else if (nm < 510) { g = 1; b = -(nm - 510) / 20; } else if (nm < 580) { r = (nm - 510) / 70; g = 1; } else if (nm < 645) { r = 1; g = -(nm - 645) / 65; } else r = 1; const h = v => Math.round(Math.max(0, Math.min(1, v)) * 255).toString(16).padStart(2, '0'); return '#' + h(r) + h(g) + h(b); }
+
+/* ── bloques de carga: ayuda visual para formular (el mínimo común múltiplo se ve como dos filas de igual longitud) ── */
+function bloquesCarga(s) {
+  if (!s) return '';
+  const u = 26, fila = (n, q, f, col, signo) => [...Array(n)].map((_, i) => `<g transform="translate(${i * q * u},0)"><rect x="1" y="1" width="${q * u - 2}" height="30" rx="7" fill="${col}" stroke="rgba(0,0,0,.15)"/><text x="${q * u / 2}" y="20" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">${esc(fTXT(f))}${signo}${q > 1 ? q : ''}</text></g>`).join('');
+  const L = s.nc * s.c.q, W = L * u + 4;
+  return `<svg class="nu-bloques" style="max-width:${Math.round(W * 1.4)}px" viewBox="0 0 ${W} 74" role="img" aria-label="${esc(t('{0} cationes de carga +{1} y {2} aniones de carga −{3}: {4} cargas positivas y {4} negativas.', s.nc, s.c.q, s.na, -s.a.q, L))}"><g transform="translate(2,2)">${fila(s.nc, s.c.q, s.c.f, '#1F6FB2', '+')}</g><g transform="translate(2,40)">${fila(s.na, -s.a.q, s.a.f, '#C9441F', '−')}</g></svg>`;
+}
+
+/* ── logros (evidencia: la gamificación ayuda sobre todo cuando refuerza el dominio, no la competición pública) ── */
+const LOGROS = [
+  ['primer', 'Primer ejercicio', 'Has empezado.'], ['diag', 'Punto de partida', 'Diagnóstico completado.'], ['racha3', 'Constancia', 'Tres días seguidos practicando.'], ['racha7', 'Hábito', 'Siete días seguidos practicando.'],
+  ['form10', 'Formulador', 'Diez aciertos seguidos en formulación y nomenclatura.'], ['config2', 'Excepciones dominadas', 'Configuración de nivel 3 correcta.'], ['apto_form', 'Requisito superado', 'APTO en un simulacro de formulación.'],
+  ['explora3d', 'Explorador 3D', 'Has girado 5 modelos distintos en el laboratorio.'], ['prediccion', 'Ojo de químico', 'Has predicho el punto final de la valoración con menos de un 5 % de error.'],
+  ['todos40', 'Base sólida', 'Los nueve RA por encima del 40 % de dominio.'], ['oro', 'Oro', 'Un RA por encima del 90 % de dominio.'], ['calibrado', 'Bien calibrado', 'Aciertas más del 80 % de lo que marcas como «Seguro» (mínimo 20).'], ['reto', 'Reto del día', 'Has completado un reto diario.']];
+const nivelRA = d => d >= 0.9 ? 'oro' : d >= 0.7 ? 'plata' : d >= 0.4 ? 'bronce' : '';
+function diasRacha(evs, ahora) {
+  const dias = new Set(evs.map(e => new Date(e.ts).toDateString())); let n = 0; const d = new Date(ahora);
+  if (!dias.has(d.toDateString())) d.setDate(d.getDate() - 1);
+  while (dias.has(d.toDateString())) { n++; d.setDate(d.getDate() - 1); }
+  return n;
+}
+function calibracion(evs) { const out = [0, 1, 2].map(c => { const xs = evs.filter(e => e.conf === c); return {n: xs.length, p: xs.length ? xs.filter(e => e.ok).length / xs.length : null}; }); return out; }
+function logrosNuevos(st, M, ahora) {
+  const ya = st.logros || {}, evs = st.ev, nuevos = [];
+  const R = resumenRA(M, ahora), cal = calibracion(evs);
+  let rachaF = 0, maxF = 0; for (const e of evs) { if (e.gen === 'f_formular' || e.gen === 'f_nombrar') { rachaF = e.ok ? rachaF + 1 : 0; maxF = Math.max(maxF, rachaF); } }
+  const cond = {primer: evs.length >= 1, diag: !!st.diagHecho, racha3: diasRacha(evs, ahora) >= 3, racha7: diasRacha(evs, ahora) >= 7, form10: maxF >= 10, config2: evs.some(e => e.gen === 'config' && e.lvl === 2 && e.ok),
+    apto_form: !!(st.extra || {}).apto_form, explora3d: Object.keys((st.extra || {}).vistos3d || {}).length >= 5, prediccion: !!(st.extra || {}).prediccion, todos40: R.every(r => r.dom >= 0.4), oro: R.some(r => r.dom >= 0.9),
+    calibrado: cal[2].n >= 20 && cal[2].p > 0.8, reto: !!(st.extra || {}).retos};
+  for (const [id] of LOGROS) if (cond[id] && !ya[id]) nuevos.push(id);
+  return nuevos;
+}
+/* reto diario: 5 ejercicios intercalados (3 de los tipos más flojos + 2 al azar), fijos para cada día */
+function retoDelDia(M, ahora) {
+  const hoy = new Date(ahora).toISOString().slice(0, 10), r = rngDe('reto' + hoy);
+  const flojos = GENS.slice().sort((a, b) => (M[a] ? dominioGen(M[a], ahora) : 0.3) - (M[b] ? dominioGen(M[b], ahora) : 0.3) || a.localeCompare(b)).slice(0, 3);
+  const otros = r.shuffle(GENS.filter(g => !flojos.includes(g))).slice(0, 2);
+  const lista = r.shuffle([...flojos, ...otros]);
+  return {fecha: hoy, items: lista.map((g, i) => ({gen: g, lvl: M[g] ? nivelPara(M[g]) : 0, seed: 'reto' + hoy + i})), hechos: []};
+}
+
 /* ══ InorgánicIA · interfaz. Los ejercicios y su corrección vienen de generadores.js (código determinista);
    la ruta, de motor.js; la IA solo da pistas que no revelan la solución, explica errores y comenta la pregunta descriptiva. ══ */
-const VERSION = '1.0.1';
+const VERSION = '1.1.0';
 const STEPS = ['Inicio', 'Diagnóstico', 'Practicar', 'Simulacros', 'Progreso'];
 const HUBS = ['Laboratorio interactivo', 'Profesorado', 'Método y evidencia'];
 const NAV = [['Empezar', 'Funciona sin clave de IA y sin conexión.'], ['Ir a practicar', 'Contesta lo que sepas; «No lo sé» también ayuda.'], ['Simulacros', 'Pistas graduadas: pídelas solo si te atascas.'], ['Ver mi progreso', 'Corrige al final, como en el examen.'], ['Volver al inicio', 'Repasa lo que el modelo marca como vencido.']];
@@ -3653,7 +4120,7 @@ const GLOS = [
   ['Privacidad', 'Todo se guarda en este navegador. A la IA solo sale lo que pides que revise, y antes del primer envío ves la muestra. Tu registro solo sale si lo exportas tú.'],
   ['Sin conexión', 'Los ejercicios, la corrección, los simulacros y el progreso funcionan sin red. Solo la IA necesita conexión.'],
   ['Límites', 'Es una herramienta de estudio, no un examen oficial. Los nombres en inglés y portugués y algunos ligandos de coordinación deben revisarse con el profesorado. El dominio es una estimación, no una nota.']];
-let S = {ev: [], diag: {i: 0, res: []}, diagHecho: false, cur: null, foco: '', vistos: {}, sims: {}, simTab: 'form', labTab: 'tabla', seudo: '', desc: {}, inclResp: false};
+let S = {ev: [], diag: {i: 0, res: []}, diagHecho: false, cur: null, foco: '', vistos: {}, sims: {}, simTab: 'form', labTab: 'tabla', seudo: '', desc: {}, inclResp: false, extra: {}, logros: {}, reto: null, retoOn: false};
 let MODO_EJ = false;
 const KEYP = () => MODO_EJ ? 'ejemplo' : 'main';
 let ENVIO_OK = false, M = {}, SES = {n: 0, ok: 0, racha: 0};
@@ -3665,7 +4132,21 @@ const BLOOM = () => ({recordar: t('recordar'), comprender: t('comprender'), apli
 function registra(it, ok, extra = {}) {
   const ev = {ts: ahora(), gen: it.gen, ra: it.ra, lvl: it.lvl, ok: !!ok, ms: extra.ms || 0, pista: !!extra.pista, modo: extra.modo || 'practica'};
   if (extra.resp != null && !ok) ev.resp = String(typeof extra.resp === 'object' ? JSON.stringify(extra.resp) : extra.resp).slice(0, 40);
-  S.ev.push(ev); recalcula(); guarda(); return ev;
+  if (extra.conf != null) ev.conf = extra.conf;
+  S.ev.push(ev); recalcula();
+  if (S.cur && S.cur.reto && ev.modo === 'practica' && S.reto && S.reto.hechos.length < S.reto.items.length) { S.reto.hechos.push(!!ok); if (S.reto.hechos.length === S.reto.items.length) { S.extra.retos = (S.extra.retos || 0) + 1; S.retoOn = false; toast(t('¡Reto del día completado: {0} de {1}!', S.reto.hechos.filter(Boolean).length, S.reto.items.length)); } }
+  compruebaLogros(); guarda(); return ev;
+}
+/* logros por dominio y hábito (no por puntos ni rankings): se anuncian con una animación breve, que se omite si se prefiere menos movimiento */
+function compruebaLogros() {
+  const n = logrosNuevos(S, M, ahora()); if (!n.length) return;
+  S.logros = S.logros || {}; n.forEach(id => { S.logros[id] = ahora(); });
+  const L = LOGROS.find(x => x[0] === n[0]); toast(t('Logro desbloqueado: {0}', t(L[1])), 4000); celebra();
+}
+function celebra() {
+  if (reducido()) return; const d = document.createElement('div'); d.className = 'nu-confeti'; d.setAttribute('aria-hidden', 'true');
+  d.innerHTML = [...Array(22)].map((_, i) => `<i style="left:${4 + i * 4.3}%;background:${['#E4572E', '#1F6FB2', '#0E7C6B', '#C98200', '#6B4FD8'][i % 5]};animation-delay:${(i % 7) * 60}ms"></i>`).join('');
+  document.body.appendChild(d); setTimeout(() => d.remove(), 1800);
 }
 
 /* ═══════════ componente de ejercicio ═══════════ */
@@ -3717,10 +4198,13 @@ function cajasOrb(o) {
   return ks.map(k => { const n = CAP[k[1]] / 2, e = o[k]; const cajas = [...Array(n)].map((_, j) => { const up = j < Math.min(e, n), dn = j < e - n; return `<span class="nu-caja">${up ? '↑' : ''}${dn ? '↓' : ''}</span>`; }).join(''); return `<span class="nu-sub"><span class="nu-cajas">${cajas}</span><small>${k}</small></span>`; }).join('') + `<span class="nu-ne">${esc(t('{0} e⁻ · {1} desapareados', ne, desapareados(o)))}</span>`;
 }
 function marcaMulti(it, pid, res) { if (it.tipo !== 'multi' || !res.campos) return; for (const c of it.campos) { const f = document.querySelector(`#${pid}_${c.id}`)?.closest('.field'); if (f) f.dataset.res = res.campos[c.id] ? 'ok' : 'ko'; } }
-const chipRA = it => `<span class="fa-chip">${esc(it.ra)} · ${esc(raCorto(it.ra))}</span> <span class="fa-chip">${esc(t('nivel {0}', it.lvl + 1))}</span> <span class="fa-chip">${esc(BLOOM()[it.bloom] || it.bloom)}</span>`;
+const RA_COL = {RA01: '#C9441F', RA02: '#6B4FD8', RA03: '#1F6FB2', RA04: '#0E7C6B', RA05: '#246A8E', RA06: '#8A6100', RA07: '#B0306A', RA08: '#4F6680', RA09: '#3D7A2A'};
+const RA_SIM = {RA01: 'Fo', RA02: 'Nu', RA03: 'Pe', RA04: 'En', RA05: 'Sd', RA06: 'Ds', RA07: 'Co', RA08: 'Lb', RA09: 'Cl'};
+const chipRA = it => `<span class="fa-chip nu-chipra" style="--rc:${RA_COL[it.ra]}">${esc(it.ra)} · ${esc(raCorto(it.ra))}</span> <span class="fa-chip">${esc(t('nivel {0}', it.lvl + 1))}</span> <span class="fa-chip">${esc(BLOOM()[it.bloom] || it.bloom)}</span>`;
 
 /* ═══════════ 0 · inicio ═══════════ */
 function pintaInicio() {
+  if (!$('heroMol').firstChild) visor3D($('heroMol'), modeloMolecula(MOLECULAS.find(m => m[0] === 'SF4') || MOLECULAS[0]), {etiqueta: t('Modelo 3D de SF₄ (balancín), que puedes girar'), alto: 210});
   const n = S.ev.length; $('btnStartTxt').textContent = S.diagHecho ? t('Seguir practicando') : t('Empezar con el diagnóstico');
   $('inicioProj').innerHTML = n ? esc(t('Llevas {0} ejercicios en este navegador; dominio medio estimado {1} %.', n, Math.round(resumenRA(M, ahora()).reduce((a, r) => a + r.dom, 0) / 9 * 100))) : '';
 }
@@ -3746,7 +4230,7 @@ function respDemo(gen, r) {
 }
 async function entraEjemplo() {
   if (!MODO_EJ) await guardaYa();
-  MODO_EJ = true; S = {...S, ev: eventosDemo(), diagHecho: true, cur: null, seudo: 'E-DEMO', desc: {}, sims: {}};
+  MODO_EJ = true; S = {...S, ev: eventosDemo(), diagHecho: true, cur: null, seudo: 'E-DEMO', desc: {}, sims: {}, extra: {vistos3d: {a: 1, b: 1}}, logros: {}, reto: null, retoOn: false};
   recalcula(); $('bannerEj').hidden = false; await guardaYa(); go(4); toast(t('Ejemplo de demostración: estudiante ficticio, sin usar la IA'));
 }
 async function saleEjemplo() { MODO_EJ = false; const p = await cargaEstado('main'); S = {...S0(), ...(p || {})}; recalcula(); $('bannerEj').hidden = true; go(0); }
@@ -3775,15 +4259,24 @@ function pintaDiag() {
 /* ═══════════ 2 · práctica adaptativa ═══════════ */
 function opcionesFoco() { return `<option value="">${esc(t('Ruta automática (recomendado)'))}</option>` + CURR.ra.map(r => `<option value="${r.id}">${r.id} · ${esc(t(r.corto))}</option>`).join(''); }
 $('selFoco').onchange = () => { S.foco = $('selFoco').value; S.cur = null; guarda(); pintaPractica(); };
+function retoHoy() { const hoy = new Date(ahora()).toISOString().slice(0, 10); if (!S.reto || S.reto.fecha !== hoy) { S.reto = retoDelDia(M, ahora()); S.retoOn = false; } return S.reto; }
+function pintaReto() {
+  const r = retoHoy(), n = r.hechos.length, tot = r.items.length, fin = n >= tot;
+  $('retoCard').innerHTML = `<div class="nu-reto${S.retoOn ? ' on' : ''}"><div><b>${ico('flame')} ${esc(t('Reto del día'))}</b> <span class="muted">${esc(t('5 ejercicios intercalados: 3 de tus tipos más flojos y 2 sorpresa.'))}</span></div><div class="nu-retodots" role="img" aria-label="${esc(t('{0} de {1} hechos', n, tot))}">${r.items.map((_, i) => `<span class="${i < n ? (r.hechos[i] ? 'ok' : 'ko') : ''}"></span>`).join('')}</div>${fin ? `<span class="nu-retofin">${esc(t('Hecho: {0} de {1}', r.hechos.filter(Boolean).length, tot))}</span>` : `<button type="button" class="btn btn-sm ${S.retoOn ? 'btn-ghost' : 'btn-primary'}" id="retoBtn">${esc(S.retoOn ? t('Volver a la ruta') : n ? t('Continuar el reto') : t('Empezar el reto'))}</button>`}</div>`;
+  if ($('retoBtn')) $('retoBtn').onclick = () => { S.retoOn = !S.retoOn; S.cur = null; guarda(); pintaPractica(); };
+}
 function nuevoEjercicio() {
+  const r = S.retoOn && retoHoy();
+  if (r && r.hechos.length < r.items.length) { const x = r.items[r.hechos.length]; S.cur = {gen: x.gen, lvl: x.lvl, seed: x.seed, t0: ahora(), intentos: 0, pistas: 0, auto: 0, hecho: false, reto: true, razones: [{k: 'reto', i: r.hechos.length + 1}]}; guarda(); return; }
   const s = siguiente(M, S.ev, ahora(), {foco: S.foco || null});
   S.cur = {gen: s.gen, lvl: s.lvl, seed: uid('s'), t0: ahora(), intentos: 0, pistas: 0, auto: (M[s.gen]?.n || 0) < 3 ? 1 : 0, hecho: false, razones: s.razones};   // auto: pistas visibles de entrada; se retiran al practicar
   guarda();
 }
 function textoRazon(z) {
-  return {nuevo: t('Aún no has practicado este tipo de ejercicio.'), dominio: t('Tu dominio estimado aquí es del {0} %.', z.v), repaso: t('Toca repasarlo: hace {0} día(s) que no lo practicas y el modelo estima que empiezas a olvidarlo.', z.dias), peso: t('Pesa mucho en la evaluación ({0} es requisito o tiene mucho peso en la guía).', z.ra), intercalado: t('Se intercala con otros temas: mezclar tipos de problemas ayuda a elegir el método correcto.'), cobertura: t('Hace más de 10 ejercicios que no sale este resultado de aprendizaje: así no se queda ninguno atrás.')}[z.k] || '';
+  return {nuevo: t('Aún no has practicado este tipo de ejercicio.'), dominio: t('Tu dominio estimado aquí es del {0} %.', z.v), repaso: t('Toca repasarlo: hace {0} día(s) que no lo practicas y el modelo estima que empiezas a olvidarlo.', z.dias), peso: t('Pesa mucho en la evaluación ({0} es requisito o tiene mucho peso en la guía).', z.ra), intercalado: t('Se intercala con otros temas: mezclar tipos de problemas ayuda a elegir el método correcto.'), cobertura: t('Hace más de 10 ejercicios que no sale este resultado de aprendizaje: así no se queda ninguno atrás.'), reto: t('Ejercicio {0} de 5 del reto del día.', z.i)}[z.k] || '';
 }
 function pintaPractica() {
+  pintaReto();
   $('selFoco').innerHTML = opcionesFoco(); $('selFoco').value = S.foco || '';
   $('sesion').innerHTML = SES.n ? esc(t('Sesión: {0}/{1} correctas · racha {2}', SES.ok, SES.n, SES.racha)) : '';
   if (!S.cur || (S.cur.hecho && S.cur._avanzar)) nuevoEjercicio();
@@ -3799,6 +4292,7 @@ function pintaPractica() {
   const pid = 'p';
   $('itemCard').innerHTML = `<p class="nu-meta">${chipRA(it)} <span class="fa-chip">${esc(nombreGen(c.gen))}</span></p><div class="nu-enun">${it.enun}</div>${widget(it, pid)}
     <ol class="nu-pasos nu-pistas" id="pPistas">${it.pasos.slice(0, Math.min(it.pasos.length, (c.auto || 0) + c.pistas)).map(p => `<li>${p}</li>`).join('')}</ol>
+    <div class="nu-conf" role="group" aria-label="${esc(t('¿Qué seguridad tienes?'))}"><span>${esc(t('¿Qué seguridad tienes?'))}</span>${[t('Lo adivino'), t('Creo que sí'), t('Seguro')].map((l, i) => `<button type="button" class="nu-confb" data-conf="${i}" aria-pressed="${c.conf === i}">${esc(l)}</button>`).join('')}</div>
     <div class="actions"><button class="btn btn-primary" id="pOk" type="button">${ico('check')} ${esc(t('Comprobar'))}</button><button class="btn btn-ghost" id="pPista" type="button">${ico('bulb')} <span id="pPistaTxt"></span></button><button class="btn btn-ghost" id="pIA" type="button">${ico('sparkles')} ${esc(t('Pista de la IA'))}</button><button class="btn btn-ghost" id="pNs" type="button">${esc(t('No lo sé'))}</button></div>
     <div id="pFb" aria-live="polite"></div>`;
   enlaza(it, pid);
@@ -3806,8 +4300,9 @@ function pintaPractica() {
   const pistaTxt = () => { $('pPistaTxt').textContent = vistas() < it.pasos.length ? t('Pista ({0}/{1})', vistas() + 1, it.pasos.length) : t('Sin más pistas'); $('pPista').disabled = vistas() >= it.pasos.length || c.hecho; };
   pistaTxt();
   $('pPista').onclick = () => { if (vistas() >= it.pasos.length) return; c.pistas++; $('pPistas').insertAdjacentHTML('beforeend', `<li>${it.pasos[vistas() - 1]}</li>`); pistaTxt(); guarda(); };
+  $$('#itemCard [data-conf]').forEach(b => b.onclick = () => { if (c.hecho) return; c.conf = +b.dataset.conf; $$('#itemCard [data-conf]').forEach(x => x.setAttribute('aria-pressed', x === b ? 'true' : 'false')); guarda(); });
   $('pOk').onclick = () => compruebaPractica(it, pid);
-  $('pNs').onclick = () => { if (c.hecho) return; if (!c.intentos) { registra(it, false, {ms: ahora() - c.t0, pista: c.pistas > 0}); sesion(false); } c.intentos = 2; cierra(it, pid, {ok: false}, true); };
+  $('pNs').onclick = () => { if (c.hecho) return; if (!c.intentos) { registra(it, false, {ms: ahora() - c.t0, pista: c.pistas > 0, conf: 0}); sesion(false); } c.intentos = 2; cierra(it, pid, {ok: false}, true); };
   $('pIA').onclick = () => pistaIA(it, leer(it, pid));
   document.onnuenter = () => { if (c.hecho) $('pSig')?.click(); else $('pOk').click(); };
   if (c.hecho) cierra(it, pid, {ok: c.ok}, false);
@@ -3819,9 +4314,9 @@ function compruebaPractica(it, pid) {
   const r = leer(it, pid); if (vacia(it, r)) return toast(t('Escribe o elige una respuesta.'));
   const res = it.check(r); if (res.invalida) { $('pFb').innerHTML = `<div class="aviso">${esc(res.diag)}</div>`; return; }
   c.intentos++; marcaMulti(it, pid, res);
-  if (c.intentos === 1) { registra(it, res.ok, {ms: ahora() - c.t0, pista: c.pistas > 0, resp: r}); sesion(res.ok); }
+  if (c.intentos === 1) { registra(it, res.ok, {ms: ahora() - c.t0, pista: c.pistas > 0, resp: r, conf: c.conf}); sesion(res.ok); }
   if (res.ok) { c.ok = c.intentos === 1; cierra(it, pid, res, true); return; }
-  if (c.intentos === 1) { $('pFb').innerHTML = `<div class="aviso"><b>✗ ${esc(t('Todavía no.'))}</b> ${res.diag ? res.diag : esc(t('Revisa tu respuesta: tienes otro intento antes de ver la solución.'))}</div><div class="actions"><button class="btn btn-ghost btn-sm" id="pVer" type="button">${esc(t('Ver la solución'))}</button></div>`; $('pVer').onclick = () => { c.intentos = 2; cierra(it, pid, res, true); }; guarda(); return; }
+  if (c.intentos === 1) { $('pFb').innerHTML = `<div class="aviso"><b>✗ ${esc(t('Todavía no.'))}</b> ${res.diag ? res.diag : esc(t('Revisa tu respuesta: tienes otro intento antes de ver la solución.'))}${c.conf === 2 ? '<br><i>' + esc(t('Estabas seguro y no era así. Precisamente estos errores, una vez corregidos, son los que mejor se recuerdan: vale la pena entenderlo bien.')) + '</i>' : ''}</div><div class="actions"><button class="btn btn-ghost btn-sm" id="pVer" type="button">${esc(t('Ver la solución'))}</button></div>`; $('pVer').onclick = () => { c.intentos = 2; cierra(it, pid, res, true); }; guarda(); return; }
   c.ok = false; cierra(it, pid, res, true);
 }
 function cierra(it, pid, res, nuevo) {
@@ -3830,12 +4325,26 @@ function cierra(it, pid, res, nuevo) {
   $('pFb').innerHTML = `<div class="${ok ? 'nu-okb' : 'aviso'}"><b>${ok ? '✓ ' + esc(c.intentos > 1 ? t('Correcto en el segundo intento.') : t('¡Correcto!')) : '✗ ' + esc(t('Solución'))}</b> ${ok ? '' : ''}${!ok && res.diag ? '<br>' + res.diag : ''}<br><span class="nu-sol">${esc(t('Respuesta:'))} ${it.sol}</span></div>
     ${it.exp ? `<p class="help">${it.exp}</p>` : ''}<details class="nu-det" ${ok ? '' : 'open'}><summary>${esc(t('Resolución paso a paso'))}</summary><ol class="nu-pasos">${it.pasos.map(p => `<li>${p}</li>`).join('')}</ol></details>
     ${it.tipo === 'config' ? `<div class="nu-prev nu-orb">${cajasOrb(it.conf)}</div>` : ''}
+    ${it.cp && it.cp.s ? `<div class="nu-visbox"><p class="help">${esc(t('Bloques de carga: las dos filas deben medir lo mismo (carga total cero).'))}</p>${bloquesCarga(it.cp.s)}</div>` : ''}
+    <div id="pVis"></div>
+    ${!ok && it.pasos.length > 1 && nuevo ? `<div class="nu-autoexp" id="pAuto"><p><b>${esc(t('Antes de seguir:'))}</b> ${esc(t('¿en qué paso de la resolución estaba tu fallo?'))}</p><div class="nu-autob">${it.pasos.map((_, i) => `<button type="button" class="btn btn-sm btn-ghost" data-se="${i}">${esc(t('Paso {0}', i + 1))}</button>`).join('')}<button type="button" class="btn btn-sm btn-ghost" data-se="-1">${esc(t('Fue un despiste'))}</button></div></div>` : ''}
     <div class="actions"><button class="btn btn-primary" id="pSig" type="button">${esc(t('Siguiente ejercicio'))} ${ico('right')}</button>${ok ? '' : `<button class="btn btn-ghost" id="pExp" type="button">${ico('sparkles')} ${esc(t('Explícame mi error (IA)'))}</button>`}<button class="btn btn-ghost btn-sm" id="pLab" type="button">${ico('grid')} ${esc(t('Explorarlo en el laboratorio'))}</button></div><div id="pIAres"></div>`;
   ['pOk', 'pNs', 'pPista'].forEach(id => { if ($(id)) $(id).disabled = true; });
   $('pSig').onclick = () => { S.cur._avanzar = true; pintaPractica(); window.scrollTo({top: 0}); };
   if ($('pExp')) $('pExp').onclick = () => explicaIA(it, leer(it, pid), res);
   $('pLab').onclick = () => { S.labTab = {RA03: 'tabla', RA02: it.gen === 'desintegracion' || it.gen === 'semivida' ? 'nuc' : 'tabla', RA04: it.gen === 'om' ? 'om' : 'vsepr'}[it.ra] || 'tabla'; go(5); };
+  montaVisual(it, $('pVis'));
+  $$('#pAuto [data-se]').forEach(b => b.onclick = () => { const ev = S.ev[S.ev.length - 1]; if (ev && ev.gen === it.gen) ev.se = +b.dataset.se; guarda(); $('pAuto').innerHTML = `<p class="help">${esc(+b.dataset.se < 0 ? t('Anotado. Leer despacio el enunciado evita muchos despistes.') : t('Anotado. Localizar el paso exacto que falla es una de las formas más eficaces de no repetir el error.'))}</p>`; });
   if (nuevo) $('pSig').focus({preventScroll: true});
+}
+/* modelo 3D o esquema que acompaña a la solución (se muestra después de responder, para no regalar la respuesta) */
+function montaVisual(it, host) {
+  if (!host) return; let mod = null, et = '';
+  if (it.gen === 'trpecv') { const m = MOLECULAS.find(x => x[0] === it.mol.f); mod = modeloMolecula(m); et = t('Modelo 3D de {0}: {1}', fTXT(m[0].replace('^', '')), geoT(it.mol.geom)); }
+  else if (it.cx && (it.gen === 'complejo' || it.gen === 'complejo_nombre')) { const c = COMPLEJOS.find(x => complejo(x).form === it.cx.form); mod = modeloComplejo(c); et = t('Modelo 3D de {0}: geometría {1}', fTXT(it.cx.form.replace('^', '')), GEOC()[it.cx.g]); }
+  else if (it.red) { mod = modeloRed(it.red); et = t('Celda unidad {0}', nomCel(it.red)); }
+  if (!mod) return;
+  host.innerHTML = `<div class="nu-visbox"><p class="help">${ico('grid')} ${esc(et)}</p><div class="nu-v3h"></div></div>`; visor3D(host.querySelector('.nu-v3h'), mod, {etiqueta: et, alto: 240});
 }
 
 /* ═══════════ IA: pistas sin chivatazos, explicación de errores y comentario de la descriptiva ═══════════ */
@@ -3937,7 +4446,7 @@ function corrigeSim(tab, items, st, nuevo) {
     return {ok: c.ok, resp: v ? null : r, apartado: it.apartado, pts: it.pts, parte: it.parte}; });
   st.corregido = true; guarda();
   let html = '';
-  if (tab === 'form') { const e = evaluaFormulacion(res); html = `<div class="${e.apto ? 'nu-okb' : 'aviso'}"><b>${e.apto ? esc(t('APTO en el simulacro')) : esc(t('NO APTO en el simulacro'))}</b> · ${esc(t('{0} aciertos de 20 · fallos en nomenclatura: {1} · fallos en formulación: {2}', e.aciertos, e.fallosNom, e.fallosForm))}</div>`; }
+  if (tab === 'form') { const e = evaluaFormulacion(res); if (e.apto && nuevo) { S.extra.apto_form = true; compruebaLogros(); } html = `<div class="${e.apto ? 'nu-okb' : 'aviso'}"><b>${e.apto ? esc(t('APTO en el simulacro')) : esc(t('NO APTO en el simulacro'))}</b> · ${esc(t('{0} aciertos de 20 · fallos en nomenclatura: {1} · fallos en formulación: {2}', e.aciertos, e.fallosNom, e.fallosForm))}</div>`; }
   else if (tab === 'prac') { const e = evaluaPracticas(res); html = `<div class="${e.apto ? 'nu-okb' : 'aviso'}"><b>${esc(t('Nota del simulacro: {0} / 10', fmt(e.nota, 3)))}</b> · ${esc(t('{0} aciertos, {1} fallos (−0,25 cada uno), {2} sin contestar', e.aciertos, e.fallos, e.blancos))} · ${e.apto ? esc(t('apto')) : esc(t('no apto'))}</div>`; }
   else { const auto = res.reduce((a, x) => a + (x.ok ? x.pts : 0), 0), d = S.desc, autoD = d.marcados ? Math.round(6 * d.marcados.filter(Boolean).length / DESC_Q()[d.q || 0].puntos.length * 10) / 10 : null;
     html = `<div class="nu-okb"><b>${esc(t('Parte corregida por el código: {0} / 14', auto))}</b>${autoD !== null ? ` · ${esc(t('Descriptiva (tu autoevaluación): {0} / 6', fmt(autoD, 2)))} · <b>${esc(t('Total orientativo: {0} / 20', fmt(auto + autoD, 3)))}</b>` : ` · ${esc(t('Corrige la descriptiva con la lista de comprobación para ver el total orientativo.'))}`}</div>`; }
@@ -4010,6 +4519,12 @@ function pintaProgreso() {
   const dias = [...Array(14)].map((_, i) => { const d0 = new Date(now - (13 - i) * 86400000); d0.setHours(0, 0, 0, 0); const evs = S.ev.filter(e => e.ts >= +d0 && e.ts < +d0 + 86400000); return {d: d0, n: evs.length, ok: evs.filter(e => e.ok).length}; });
   const mx = Math.max(1, ...dias.map(x => x.n)), tot = S.ev.length, ac = S.ev.filter(e => e.ok).length;
   $('actividad').innerHTML = `<svg class="nu-act" viewBox="0 0 280 90" role="img" aria-label="${esc(t('Ejercicios por día en las dos últimas semanas'))}"><title>${esc(t('Ejercicios por día en las dos últimas semanas'))}</title>${dias.map((x, i) => `<rect x="${i * 20 + 2}" y="${80 - x.n / mx * 70}" width="16" height="${x.n / mx * 70}" rx="3" fill="#D8E0E9"/><rect x="${i * 20 + 2}" y="${80 - x.ok / mx * 70}" width="16" height="${x.ok / mx * 70}" rx="3" fill="#0E7C6B"/>`).join('')}<line x1="0" y1="80.5" x2="280" y2="80.5" stroke="#B9C6D3"/></svg><p class="help">${esc(t('{0} ejercicios · {1} % de aciertos al primer intento. En verde, los aciertos.', tot, tot ? Math.round(ac / tot * 100) : 0))}</p>`;
+  $('mapaRA').innerHTML = R.map(r => { const p = Math.round(r.dom * 100), nv = nivelRA(r.dom); return `<button type="button" class="nu-tile ${nv}" style="--rc:${RA_COL[r.id]}" data-foco="${r.id}" aria-label="${esc(r.id + ' · ' + raCorto(r.id) + ': ' + p + ' %' + (nv ? ' · ' + t({oro: 'Oro', plata: 'Plata', bronce: 'Bronce'}[nv]) : ''))}"><span class="nu-tsim">${RA_SIM[r.id]}</span><span class="nu-tid">${r.id}</span><span class="nu-tn">${esc(raCorto(r.id))}</span><span class="nu-tring"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15" fill="none" stroke="rgba(0,0,0,.08)" stroke-width="4"/><circle cx="18" cy="18" r="15" fill="none" stroke="var(--rc)" stroke-width="4" stroke-linecap="round" stroke-dasharray="${(p * 0.942).toFixed(1)} 94.2" transform="rotate(-90 18 18)"/></svg><b>${p}</b></span>${nv ? `<span class="nu-medal">${esc(t({oro: 'Oro', plata: 'Plata', bronce: 'Bronce'}[nv]))}</span>` : ''}</button>`; }).join('');
+  $$('#mapaRA [data-foco]').forEach(b => b.onclick = () => { S.foco = b.dataset.foco; S.cur = null; S.retoOn = false; guarda(); go(2); });
+  const rc = diasRacha(S.ev, now); $('rachaBox').innerHTML = `${ico('flame')} <b>${esc(t('Racha: {0} día(s) seguidos', rc))}</b> <span class="muted">${esc(t('Practicar un poco cada día rinde más que mucho de golpe (práctica espaciada).'))}</span>`;
+  $('logros').innerHTML = LOGROS.map(([id, n, d]) => { const ok = (S.logros || {})[id]; return `<div class="nu-logro${ok ? ' on' : ''}"><span class="nu-lico" aria-hidden="true">${ok ? '★' : '☆'}</span><div><b>${esc(t(n))}</b><small>${esc(t(d))}</small></div><span class="sr-only">${esc(ok ? t('conseguido') : t('pendiente'))}</span></div>`; }).join('');
+  const cal = calibracion(S.ev), et = [t('Lo adivino'), t('Creo que sí'), t('Seguro')];
+  $('calib').innerHTML = cal.some(c => c.n) ? `<svg viewBox="0 0 300 150" class="nu-cal" role="img" aria-label="${esc(cal.map((c, i) => et[i] + ': ' + (c.p == null ? '—' : Math.round(c.p * 100) + ' %') + ' (n=' + c.n + ')').join('; '))}">${cal.map((c, i) => { const h = c.p == null ? 0 : c.p * 100, x = 30 + i * 90; return `<rect x="${x}" y="${120 - h}" width="60" height="${h}" rx="6" fill="${['#9DB0C4', '#2F7FA8', '#0E7C6B'][i]}"/><text x="${x + 30}" y="${114 - h}" text-anchor="middle" font-size="12" font-weight="700" fill="#0F2237">${c.p == null ? '—' : Math.round(h) + ' %'}</text><text x="${x + 30}" y="136" text-anchor="middle" font-size="11" fill="#4F6680">${esc(et[i])}</text><text x="${x + 30}" y="148" text-anchor="middle" font-size="10" fill="#4F6680">n=${c.n}</text>`; }).join('')}</svg>` : `<p class="muted">${esc(t('Marca tu seguridad antes de comprobar y aquí verás si lo que crees saber coincide con lo que sabes.'))}</p>`;
   $('seudo').textContent = S.seudo; $('chkResp').checked = !!S.inclResp;
 }
 $('chkResp').onchange = () => { S.inclResp = $('chkResp').checked; guarda(); };
@@ -4026,7 +4541,7 @@ $('btnReset').onclick = async () => { if (ahora() - _reset > 4000) { _reset = ah
 
 /* ═══════════ 5 · laboratorio interactivo ═══════════ */
 $$('#labTabs [data-lab]').forEach(b => b.onclick = () => { S.labTab = b.dataset.lab; guarda(); pintaLab(); });
-function pintaLab() { const tb = S.labTab || 'tabla'; $$('#labTabs [data-lab]').forEach(b => b.setAttribute('aria-pressed', b.dataset.lab === tb ? 'true' : 'false')); ({tabla: labTabla, vsepr: labVsepr, om: labOM, nuc: labNuc})[tb](); }
+function pintaLab() { const tb = S.labTab || 'tabla'; $$('#labTabs [data-lab]').forEach(b => b.setAttribute('aria-pressed', b.dataset.lab === tb ? 'true' : 'false')); clearInterval(_anim); ({tabla: labTabla, vsepr: labVsepr, om: labOM, nuc: labNuc, m3d: lab3D, red: labRed, aufbau: labAufbau, val: labVal, llama: labLlama})[tb](); }
 let _labEl = 26, _labModo = 'bloque';
 function colorEl(z) {
   const s = SIMB[z];
@@ -4094,6 +4609,72 @@ function labNuc() {
     <div><svg viewBox="0 0 290 170" class="nu-omsvg" role="img" aria-label="${esc(t('Curva de desintegración'))}"><title>${esc(t('Curva de desintegración'))}</title><line x1="20" y1="150" x2="275" y2="150" stroke="#B9C6D3"/><line x1="20" y1="15" x2="20" y2="150" stroke="#B9C6D3"/>${[1, 2, 3, 4, 5].map(k => `<line x1="${20 + k * 50}" y1="150" x2="${20 + k * 50}" y2="154" stroke="#7C93AC"/><text x="${20 + k * 50}" y="166" font-size="10" text-anchor="middle" fill="#5D7691">${k} t½</text>`).join('')}<polyline points="${pts}" fill="none" stroke="#E4572E" stroke-width="3"/><circle cx="${20 + _nuT * 50}" cy="${150 - f * 130}" r="6" fill="#0F2237"/></svg></div></div>`;
   $('nuSel').value = _nuSel; $('nuSel').onchange = () => { _nuSel = +$('nuSel').value; labNuc(); };
   $('nuT').oninput = () => { _nuT = +$('nuT').value; labNuc(); $('nuT').focus(); };
+  const r = rngDe('nucleos' + _nuSel), uu = [...Array(100)].map(() => r.f()), quedan = uu.filter(x => x >= 1 - f).length;
+  $('labBody').insertAdjacentHTML('beforeend', `<div class="nu-visbox"><p class="help">${esc(t('Cien núcleos: cada uno se desintegra al azar, pero en conjunto siguen la curva. Quedan {0} de 100 (la curva predice {1}).', quedan, Math.round(f * 100)))}</p><svg viewBox="0 0 200 100" class="nu-nucgrid" role="img" aria-label="${esc(t('Quedan {0} de 100 núcleos', quedan))}">${uu.map((x, i) => `<circle cx="${10 + (i % 20) * 9.5}" cy="${10 + Math.floor(i / 20) * 19}" r="4" fill="${x >= 1 - f ? '#C98200' : '#D5DEE8'}"/>`).join('')}</svg></div>`);
+}
+/* ── laboratorio visual 1.1 ── */
+let _anim = 0, _m3 = null, _red = 'fcc', _azZ = 26, _azI = -1, _valV = 0, _valPred = null, _llama = 'Na';
+function marca3d(k) { S.extra.vistos3d = S.extra.vistos3d || {}; if (!S.extra.vistos3d[k]) { S.extra.vistos3d[k] = 1; guarda(); compruebaLogros(); } }
+function lab3D() {
+  const m = _m3 ?? MOLECULAS.findIndex(x => x[0] === 'NH3'), x = trpecv(MOLECULAS[m]);
+  $('labBody').innerHTML = `<div class="nu-vsgrid"><div><div class="field"><label for="m3Sel">${esc(t('Especie'))}</label><select id="m3Sel">${MOLECULAS.map((q, i) => `<option value="${i}">${fTXT(q[0].replace('^', ''))}</option>`).join('')}</select></div>
+    <dl class="nu-dl"><dt>${esc(t('Notación'))}</dt><dd>${x.clave}</dd><dt>${esc(t('Geometría electrónica'))}</dt><dd>${esc(geoT(GEOM_E[x.sn]))}</dd><dt>${esc(t('Geometría molecular'))}</dt><dd><b>${esc(geoT(GEOM[x.clave]))}</b></dd><dt>${esc(t('Hibridación'))}</dt><dd>${HIBR[x.sn]}</dd></dl>
+    <p class="help">${esc(t('Los lóbulos naranjas punteados son pares libres: no se ven en la forma de la molécula, pero empujan a los enlaces.'))}</p>
+    <p class="help">${esc(t('Ver en 3D ayuda a pasar del dibujo plano a la forma real; la visualización espacial predice el rendimiento en química y se entrena.'))}</p></div><div id="m3v"></div></div>`;
+  const sel = $('m3Sel'); sel.value = m; sel.onchange = () => { _m3 = +sel.value; lab3D(); sel.focus(); };
+  visor3D($('m3v'), modeloMolecula(MOLECULAS[m]), {etiqueta: t('Modelo 3D de {0}: {1}', fTXT(MOLECULAS[m][0].replace('^', '')), geoT(GEOM[x.clave]))}); marca3d('m' + m);
+}
+function labRed() {
+  const info = {cs: [1, 6, 52], bcc: [2, 8, 68], fcc: [4, 12, 74], nacl: [4, 6, null]}[_red];
+  $('labBody').innerHTML = `<div class="nu-vsgrid"><div><div class="nu-seg" role="group" aria-label="${esc(t('Tipo de red'))}">${['cs', 'bcc', 'fcc', 'nacl'].map(k => `<button type="button" class="btn btn-sm ${k === _red ? 'btn-primary' : 'btn-ghost'}" data-red="${k}" aria-pressed="${k === _red}">${esc(k === 'nacl' ? t('NaCl (sal gema)') : nomCel(k))}</button>`).join('')}</div>
+    <dl class="nu-dl"><dt>${esc(_red === 'nacl' ? t('Unidades NaCl por celda') : t('Átomos por celda'))}</dt><dd><b>${info[0]}</b></dd><dt>${esc(t('Número de coordinación'))}</dt><dd>${info[1]}</dd>${info[2] ? `<dt>${esc(t('Fracción de empaquetamiento'))}</dt><dd>${info[2]} %</dd>` : ''}</dl>
+    <p class="help">${esc({cs: t('Solo vértices: 8 × 1/8 = 1 átomo. Mucho hueco libre: casi ningún metal la adopta (el polonio sí).'), bcc: t('Vértices + uno en el centro (naranja): 8 × 1/8 + 1 = 2. Ejemplos: Fe α, Na, K, Cr.'), fcc: t('Vértices + centros de las caras (azules): 8 × 1/8 + 6 × 1/2 = 4. Ejemplos: Cu, Ag, Au, Al.'), nacl: t('Dos redes FCC interpenetradas: cada Na⁺ está rodeado por 6 Cl⁻ en octaedro, y viceversa.')}[_red])}</p></div><div id="redv"></div></div>`;
+  $$('[data-red]').forEach(b => b.onclick = () => { _red = b.dataset.red; labRed(); $(`[data-red=${_red}]`)?.focus(); });
+  visor3D($('redv'), modeloRed(_red), {etiqueta: _red === 'nacl' ? t('Celda de NaCl') : t('Celda unidad {0}', nomCel(_red))}); marca3d('r' + _red);
+}
+function labAufbau() {
+  const {pasos} = pasosLlenado(_azZ), i = _azI < 0 ? pasos.length - 1 : Math.min(_azI, pasos.length - 1), o = pasos[i] || {}, exc = o._exc;
+  const conf = {...o}; delete conf._exc;
+  $('labBody').innerHTML = `<div class="field"><label for="azZ">${esc(t('Elemento'))}</label><select id="azZ">${SIMB.slice(1, 87).map((x, k) => `<option value="${k + 1}">${k + 1} · ${x} · ${esc(nomEl(x))}</option>`).join('')}</select></div>
+    <div class="actions"><button type="button" class="btn btn-primary btn-sm" id="azPlay">${ico('play')} ${esc(t('Reproducir'))}</button><button type="button" class="btn btn-ghost btn-sm" id="azPrev" aria-label="${esc(t('Electrón anterior'))}">−1 e⁻</button><button type="button" class="btn btn-ghost btn-sm" id="azNext" aria-label="${esc(t('Electrón siguiente'))}">+1 e⁻</button><span class="muted" aria-live="polite">${esc(t('{0} de {1} electrones', Math.min(i + 1, _azZ), _azZ))}</span></div>
+    <div class="nu-prev nu-orb" style="min-height:60px">${cajasOrb(conf)}</div>
+    <p><b>${configTxt(conf)}</b></p>
+    <p class="help">${esc(exc ? t('Excepción: un electrón pasa de ns a (n−1)d porque la subcapa d semillena o llena es más estable. La regla de llenado no lo predice: hay que saberlo.') : t('Orden de llenado (regla de Madelung, n + l): 1s 2s 2p 3s 3p 4s 3d 4p 5s 4d… En cada subcapa, primero un electrón en cada orbital con el mismo espín (regla de Hund) y después se aparean.'))}</p>`;
+  const sel = $('azZ'); sel.value = _azZ; sel.onchange = () => { _azZ = +sel.value; _azI = -1; clearInterval(_anim); labAufbau(); $('azZ').focus(); };
+  $('azPrev').onclick = () => { clearInterval(_anim); _azI = Math.max(0, i - 1); labAufbau(); $('azPrev').focus(); };
+  $('azNext').onclick = () => { clearInterval(_anim); _azI = Math.min(pasos.length - 1, i + 1); labAufbau(); $('azNext').focus(); };
+  $('azPlay').onclick = () => { clearInterval(_anim); _azI = 0; labAufbau(); _anim = setInterval(() => { if (S.labTab !== 'aufbau' || _azI >= pasos.length - 1) { clearInterval(_anim); return; } _azI++; labAufbau(); }, reducido() ? 900 : 260); };
+}
+/* valoración: predecir, observar, explicar */
+function labVal() {
+  const C0 = 0.004, V0 = 50, Ct = 0.01, Veq = C0 * V0 / Ct, pts = [];
+  for (let v = 0; v <= 35; v += 0.25) pts.push([v, pCa(v)]);
+  const X = v => 30 + v * 7.4, Y = p => 160 - (p - 2) * 14;
+  const vis = _valPred != null, curva = pts.filter(([v]) => v <= _valV).map(([v, p]) => `${X(v).toFixed(1)},${Y(p).toFixed(1)}`).join(' ');
+  $('labBody').innerHTML = `<div class="nu-vsgrid"><div><p>${esc(t('Valoras {0} mL de agua con Ca²⁺ 0,004 M usando EDTA 0,01 M a pH 10 con negro de eriocromo T.', V0))}</p>
+    ${vis ? '' : `<div class="nu-pred"><label for="valPred"><b>${esc(t('1 · Predice:'))}</b> ${esc(t('¿a qué volumen de EDTA cambiará el color? (mL)'))}</label><div class="nu-inline"><input type="number" id="valPred" step="0.1" min="0" max="35" inputmode="decimal"><button type="button" class="btn btn-primary btn-sm" id="valGo">${esc(t('Fijar predicción'))}</button></div><p class="help">${esc(t('Pista: estequiometría 1:1 entre Ca²⁺ y EDTA.'))}</p></div>`}
+    ${vis ? `<p><b>${esc(t('2 · Observa:'))}</b> ${esc(t('añade EDTA y mira el color y la curva.'))}</p><div class="field"><label for="valV">${esc(t('EDTA añadido: {0} mL', fmt(_valV, 3)))}</label><input type="range" id="valV" min="0" max="35" step="0.25" value="${_valV}"></div>
+      <div class="actions"><button type="button" class="btn btn-ghost btn-sm" id="valAuto">${ico('play')} ${esc(t('Valorar automáticamente'))}</button><button type="button" class="btn btn-ghost btn-sm" id="valReset">${esc(t('Nueva predicción'))}</button></div>
+      ${_valV >= Veq * 1.04 ? `<div class="nu-okb"><b>${esc(t('3 · Explica:'))}</b> ${esc(t('El viraje está en {0} mL: n(Ca²⁺) = 0,004 × 50 = 0,2 mmol = n(EDTA) = 0,01 × V. Tu predicción: {1} mL ({2} % de error). Antes del punto final el indicador está unido al Ca²⁺ (rojo vino); cuando el EDTA, que lo une más fuerte, lo captura todo, el indicador queda libre (azul).', fmt(Veq, 3), fmt(_valPred, 3), fmt(Math.abs(_valPred - Veq) / Veq * 100, 2)))}</div>` : ''}` : ''}
+    </div><div><div class="nu-matraz" style="--liq:${vis ? colorNET(_valV, Veq) : 'rgb(139,30,63)'}" role="img" aria-label="${esc(_valV >= Veq * 1.01 && vis ? t('Disolución azul') : t('Disolución rojo vino'))}"><div class="nu-liq"></div></div>
+    ${vis ? `<svg viewBox="0 0 300 180" class="nu-omsvg" role="img" aria-label="${esc(t('Curva de valoración: pCa frente al volumen de EDTA'))}"><line x1="30" y1="160" x2="290" y2="160" stroke="#9DB0C4"/><line x1="30" y1="10" x2="30" y2="160" stroke="#9DB0C4"/><text x="160" y="176" font-size="10" text-anchor="middle" fill="#4F6680">V EDTA (mL)</text><text x="12" y="90" font-size="10" fill="#4F6680" transform="rotate(-90 12 90)" text-anchor="middle">pCa</text><line x1="${X(_valPred)}" y1="10" x2="${X(_valPred)}" y2="160" stroke="#C9441F" stroke-dasharray="4 3"/><text x="${X(_valPred) + 3}" y="20" font-size="9" fill="#C9441F">${esc(t('tu predicción'))}</text><polyline points="${curva}" fill="none" stroke="#1F6FB2" stroke-width="2.5"/></svg>` : ''}</div></div>`;
+  if (!vis) { $('valGo').onclick = () => { const v = leeNum($('valPred').value); if (v == null || v < 0 || v > 35) return toast(t('Escribe un volumen entre 0 y 35 mL.')); _valPred = v; _valV = 0; labVal(); $('valV').focus(); }; return; }
+  if (Math.abs(_valPred - Veq) / Veq < 0.05 && _valV >= Veq * 1.04 && !S.extra.prediccion) { S.extra.prediccion = true; guarda(); compruebaLogros(); }
+  $('valV').oninput = () => { _valV = +$('valV').value; labVal(); $('valV').focus(); };
+  $('valReset').onclick = () => { clearInterval(_anim); _valPred = null; _valV = 0; labVal(); };
+  $('valAuto').onclick = () => { clearInterval(_anim); _anim = setInterval(() => { if (S.labTab !== 'val' || _valV >= 35) { clearInterval(_anim); return; } _valV += 0.25; labVal(); }, reducido() ? 120 : 60); };
+}
+const llamaTxt = k => { const x = (LLAMA.find(y => y[0] === k) || [])[1]; return x ? (x[LANG] || x.es) : ''; };
+function labLlama() {
+  const [col, lineas] = LLAMA_VIS[_llama];
+  const esp = [...Array(80)].map((_, i) => { const nm = 380 + i * 5; return `<rect x="${i * 3.5}" y="0" width="3.6" height="30" fill="${hexDeLambda(nm)}" opacity=".18"/>`; }).join('') + lineas.map(nm => `<rect x="${(nm - 380) / 5 * 3.5}" y="0" width="3" height="30" fill="${hexDeLambda(nm)}"/><text x="${(nm - 380) / 5 * 3.5 + 1.5}" y="42" font-size="8" text-anchor="middle" fill="#4F6680">${nm}</text>`).join('');
+  $('labBody').innerHTML = `<div class="nu-vsgrid"><div><div class="nu-seg" role="group" aria-label="${esc(t('Metal'))}">${Object.keys(LLAMA_VIS).map(k => `<button type="button" class="btn btn-sm ${k === _llama ? 'btn-primary' : 'btn-ghost'}" data-ll="${k}" aria-pressed="${k === _llama}">${k}</button>`).join('')}</div>
+    <p><b>${esc(nomEl(_llama))}</b>: ${esc(llamaTxt(_llama))}</p>
+    <p class="help">${esc(t('El calor excita electrones a niveles superiores; al volver emiten fotones de energías concretas (E = hc/λ). Por eso cada elemento tiene su color y sus líneas. Líneas aproximadas, en nm.'))}</p>
+    <svg viewBox="0 0 280 46" class="nu-espectro" role="img" aria-label="${esc(t('Espectro de emisión: líneas en {0} nm', lineas.join(', ')))}">${esp}</svg>
+    <p class="help">${esc(t('El potasio emite casi todo en el infrarrojo cercano (766 nm) y algo en violeta: se ve lila y el sodio lo enmascara; por eso se observa a través de un vidrio de cobalto.'))}</p></div>
+    <div class="nu-mechero" role="img" aria-label="${esc(t('Llama de color {0}', llamaTxt(_llama)))}"><div class="nu-flama${reducido() ? '' : ' viva'}" style="--fl:${col}"></div><div class="nu-tubo"></div></div></div>`;
+  $$('[data-ll]').forEach(b => b.onclick = () => { _llama = b.dataset.ll; labLlama(); $(`[data-ll=${_llama}]`)?.focus(); });
 }
 
 /* ═══════════ 6 · profesorado ═══════════ */
@@ -4149,9 +4730,20 @@ const REFS = [
   ['Sweller, J., van Merriënboer, J. J. G., & Paas, F. (1998). Cognitive architecture and instructional design. Educational Psychology Review, 10(3), 251-296.', '10.1023/A:1022193728205', 'Gestión de la carga cognitiva: un paso por pantalla y pistas a demanda.'],
   ['Dunlosky, J., Rawson, K. A., Marsh, E. J., Nathan, M. J., & Willingham, D. T. (2013). Improving students’ learning with effective learning techniques. Psychological Science in the Public Interest, 14(1), 4-58.', '10.1177/1529100612453266', 'Revisión de técnicas: recuperación y espaciado, las de mayor utilidad.'],
   ['Pelánek, R. (2016). Applications of the Elo rating system in adaptive educational systems. Computers & Education, 98, 169-179.', '10.1016/j.compedu.2016.03.017', 'Modelo de dominio tipo Elo para elegir la dificultad.'],
-  ['Pashler, H., McDaniel, M., Rohrer, D., & Bjork, R. (2008). Learning styles: Concepts and evidence. Psychological Science in the Public Interest, 9(3), 105-119.', '10.1111/j.1539-6053.2009.01038.x', 'Por qué la app NO adapta por «estilos de aprendizaje»: no hay evidencia que lo respalde.']];
+  ['Pashler, H., McDaniel, M., Rohrer, D., & Bjork, R. (2008). Learning styles: Concepts and evidence. Psychological Science in the Public Interest, 9(3), 105-119.', '10.1111/j.1539-6053.2009.01038.x', 'Por qué la app NO adapta por «estilos de aprendizaje»: no hay evidencia que lo respalde.'],
+  ["Höffler, T. N., & Leutner, D. (2007). Instructional animation versus static pictures: A meta-analysis. Learning and Instruction, 17(6), 722-738.", "10.1016/j.learninstruc.2007.09.013", "Simulaciones animadas (llenado de orbitales, valoración, desintegración): las animaciones superan a las imágenes estáticas, sobre todo cuando muestran el propio cambio."],
+  ["Ploetzner, R., Berney, S., & Bétrancourt, M. (2021). When learning from animations is more successful than learning from static pictures: learning the specifics of change. Instructional Science, 49, 497-514.", "10.1007/s11251-021-09541-w", "Por qué se animan solo los procesos (cómo se llena un orbital, cómo cae el pCa) y no lo que es estático."],
+  ["Wu, H.-K., & Shah, P. (2004). Exploring visuospatial thinking in chemistry learning. Science Education, 88(3), 465-492.", "10.1002/sce.10126", "Modelos 3D que se giran: pasar del dibujo plano a la forma espacial es una dificultad central en química."],
+  ["Sailer, M., & Homner, L. (2020). The gamification of learning: A meta-analysis. Educational Psychology Review, 32, 77-112.", "10.1007/s10648-019-09498-w", "Gamificación moderada (mapa de dominio, reto diario, logros por dominio y hábito, sin rankings públicos): efecto pequeño-moderado y variable."],
+  ["Bisra, K., Liu, Q., Nesbit, J. C., Salimi, F., & Winne, P. H. (2018). Inducing self-explanation: A meta-analysis. Educational Psychology Review, 30, 703-725.", "10.1007/s10648-018-9434-x", "Autoexplicación: tras un fallo, localizar el paso que falló."],
+  ["Butterfield, B., & Metcalfe, J. (2006). The correction of errors committed with high confidence. Metacognition and Learning, 1, 69-84.", "10.1007/s11409-006-6894-z", "Seguridad antes de comprobar: los errores cometidos con mucha seguridad se corrigen mejor (efecto de hipercorrección), y la calibración se puede ver."],
+  ["Latimier, A., Peyre, H., & Ramus, F. (2021). A meta-analytic review of the benefit of spacing out retrieval practice episodes on retention. Educational Psychology Review, 33.", "10.1007/s10648-020-09572-8", "Recuperación espaciada (repasos y racha diaria): espaciar las sesiones de recuperación mejora la retención."],
+  ["Brunmair, M., & Richter, T. (2019). Similarity matters: A meta-analysis of interleaved learning and its moderators. Psychological Bulletin, 145(11), 1029-1052.", "10.1037/bul0000209", "Reto del día intercalado: mezclar tipos parecidos ayuda a distinguirlos."],
+  ["Sinha, T., & Kapur, M. (2021). When problem solving followed by instruction works: Evidence for productive failure. Review of Educational Research, 91(5), 761-798.", "10.3102/00346543211019105", "Predecir antes de observar (valoración): intentarlo antes de la explicación prepara para entenderla."],
+  ["Deslauriers, L., McCarty, L. S., Miller, K., Callaghan, K., & Kestin, G. (2019). Measuring actual learning versus feeling of learning in response to being actively engaged in the classroom. PNAS, 116(39), 19251-19257.", "10.1073/pnas.1821936116", "Por qué practicar parece más difícil que releer aunque se aprenda más."]];
 function pintaMetodo() {
   $('metodo').innerHTML = `<div class="card"><h3>${esc(t('Qué técnicas usa y en qué se basan'))}</h3><ul class="nu-refs">${REFS.map(([c, doi, k]) => `<li><b>${esc(t(k))}</b><br><small>${esc(c)} <a href="https://doi.org/${doi}" target="_blank" rel="noopener">doi:${doi}</a></small></li>`).join('')}</ul></div>
+  <div class="card"><h3>${esc(t('Qué hay de nuevo en la 1.1 y por qué'))}</h3><p>${esc(t('Un cambio de timón hacia lo visual sin renunciar a lo que funciona: cada novedad se apoya en una revisión o metaanálisis (lista de arriba) y sirve a la práctica, no la sustituye.'))}</p><p class="help">${esc(t('Límites de la versión 1.1: su efecto en esta asignatura no se ha medido todavía; la gamificación tiene efectos pequeños y variables; los modelos 3D usan ángulos ideales y longitudes de enlace aproximadas; la valoración usa una constante condicional fija a pH 10; las líneas de la llama son aproximadas.'))}</p></div>
   <div class="card"><h3>${esc(t('Cómo decide la ruta'))}</h3><p>${esc(t('Para cada tipo de ejercicio guarda una habilidad estimada (modelo tipo Elo): sube al acertar y baja al fallar, más deprisa al principio. La probabilidad de acierto en cada nivel decide la dificultad (la más alta con al menos un 60 % de probabilidad). El dominio que ves combina esa habilidad con el olvido: si dejas pasar el intervalo de repaso, baja.'))}</p><p>${esc(t('Para elegir el siguiente ejercicio suma: peso del RA en la evaluación × lo que te falta por dominar, un extra si toca repaso o si es nuevo, y una penalización si acabas de hacer el mismo tipo o el mismo RA. Es determinista: con el mismo historial, la misma ruta.'))}</p></div>
   <div class="card"><h3>${esc(t('Qué hace el código y qué hace la IA'))}</h3><ul><li>${esc(t('Código: genera cada ejercicio, calcula la solución, corrige, diagnostica errores típicos, decide la ruta y aplica las reglas de los simulacros.'))}</li><li>${esc(t('IA (opcional): pistas (se borran las frases que revelan la solución), explicación de un error y comentario de la descriptiva (cada cita se comprueba en tu texto y se eliminan las notas).'))}</li></ul></div>
   <div class="card"><h3>${esc(t('Datos de investigación: diccionario'))}</h3><div class="table-wrap"><table><thead><tr><th>${esc(t('Campo'))}</th><th>${esc(t('Significado'))}</th></tr></thead><tbody>${[['seudonimo', t('Código aleatorio generado en el navegador; no contiene datos personales')], ['fecha', t('Fecha y hora (al minuto) de la respuesta')], ['gen', t('Tipo de ejercicio')], ['ra', t('Resultado de aprendizaje de la guía')], ['lvl', t('Nivel 0-2')], ['ok', t('Acierto al primer intento')], ['ms', t('Tiempo hasta responder, en milisegundos')], ['pista', t('Si pidió alguna pista antes de responder')], ['modo', t('practica, diag (diagnóstico) o sim-… (simulacro)')], ['resp', t('Respuesta errónea (solo si el estudiante lo autoriza)')]].map(([c, d]) => `<tr><td class="nu-mono">${c}</td><td>${esc(d)}</td></tr>`).join('')}</tbody></table></div>
@@ -4161,7 +4753,7 @@ function pintaMetodo() {
 
 /* ═══════════ arranque ═══════════ */
 document.addEventListener('nu-enter', () => { if (typeof document.onnuenter === 'function') document.onnuenter(); });
-const S0 = () => ({ev: [], diag: {i: 0, res: []}, diagHecho: false, cur: null, foco: '', vistos: {}, sims: {}, simTab: 'form', labTab: 'tabla', seudo: '', desc: {}, inclResp: false});
+const S0 = () => ({ev: [], diag: {i: 0, res: []}, diagHecho: false, cur: null, foco: '', vistos: {}, sims: {}, simTab: 'form', labTab: 'tabla', seudo: '', desc: {}, inclResp: false, extra: {}, logros: {}, reto: null, retoOn: false});
 (async () => {
   const p = await cargaEstado('main'); if (p) S = {...S0(), ...p};
   recalcula(); iniciaUI();

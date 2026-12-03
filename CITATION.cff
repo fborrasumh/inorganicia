@@ -16,8 +16,8 @@ authors:
     affiliation: "Universidad Miguel Hernández de Elche (IDiBE)"
     orcid: "https://orcid.org/0000-0002-3288-5697"
 doi: "10.5281/zenodo.24786551"
-version: "1.0.1"
-date-released: "2026-12-03"
+version: 1.1.0
+date-released: 2026-12-03
 url: "https://fborrasumh.github.io/inorganicia/"
 repository-code: "https://github.com/fborrasumh/inorganicia"
 license: MIT
